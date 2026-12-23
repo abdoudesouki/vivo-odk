@@ -1,0 +1,107 @@
+?cls	?pred	?val	?synType
+<http://xmlns.com/foaf/0.1/Person>	<http://www.w3.org/2000/01/rdf-schema#label>	"Person"	
+<http://xmlns.com/foaf/0.1/Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Project"	
+<http://xmlns.com/foaf/0.1/Agent>	<http://www.w3.org/2000/01/rdf-schema#label>	"Agent"	
+<http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>	<http://www.w3.org/2000/01/rdf-schema#label>	"Spatial Thing"	
+<http://usefulinc.com/ns/doap#Repository>	<http://www.w3.org/2000/01/rdf-schema#label>	"Úložiště"@cs	
+<http://usefulinc.com/ns/doap#Repository>	<http://www.w3.org/2000/01/rdf-schema#label>	"Repositório"@pt	
+<http://usefulinc.com/ns/doap#Repository>	<http://www.w3.org/2000/01/rdf-schema#label>	"Repository"@en	
+<http://usefulinc.com/ns/doap#Repository>	<http://www.w3.org/2000/01/rdf-schema#label>	"Repository"@de	
+<http://usefulinc.com/ns/doap#Repository>	<http://www.w3.org/2000/01/rdf-schema#label>	"Repositorio"@es	
+<http://usefulinc.com/ns/doap#Repository>	<http://www.w3.org/2000/01/rdf-schema#label>	"Dépôt"@fr	
+<http://usefulinc.com/ns/doap#Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Proyecto"@es	
+<http://usefulinc.com/ns/doap#Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Projeto"@pt	
+<http://usefulinc.com/ns/doap#Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Projet"@fr	
+<http://usefulinc.com/ns/doap#Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Projekt"@de	
+<http://usefulinc.com/ns/doap#Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Projekt"@cs	
+<http://usefulinc.com/ns/doap#Project>	<http://www.w3.org/2000/01/rdf-schema#label>	"Project"@en	
+<http://xmlns.com/foaf/0.1/Organization>	<http://www.w3.org/2000/01/rdf-schema#label>	"Organization"	
+<http://xmlns.com/foaf/0.1/Group>	<http://www.w3.org/2000/01/rdf-schema#label>	"Group"	
+<http://purl.obolibrary.org/obo/VIVO_0000000>	<http://www.w3.org/2000/01/rdf-schema#label>	"root node"@en	
+<http://purl.org/ontology/bibo/Map>	<http://www.w3.org/2000/01/rdf-schema#label>	"Map"@en	
+<http://purl.org/ontology/bibo/Document>	<http://www.w3.org/2000/01/rdf-schema#label>	"Document"@en	
+<http://purl.org/ontology/bibo/Book>	<http://www.w3.org/2000/01/rdf-schema#label>	"Book"@en	
+<http://purl.org/ontology/bibo/Chapter>	<http://www.w3.org/2000/01/rdf-schema#label>	"Chapter"@en	
+<http://purl.org/ontology/bibo/PersonalCommunicationDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"Personal Communication Document"@en	
+<http://purl.org/ontology/bibo/LegalDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"Legal Document"@en	
+<http://purl.org/ontology/bibo/Statute>	<http://www.w3.org/2000/01/rdf-schema#label>	"Statute"@en	
+<http://purl.org/ontology/bibo/DocumentStatus>	<http://www.w3.org/2000/01/rdf-schema#label>	"Document Status"@en	
+<http://purl.org/ontology/bibo/Performance>	<http://www.w3.org/2000/01/rdf-schema#label>	"Performance"@en	
+<http://purl.org/ontology/bibo/Workshop>	<http://www.w3.org/2000/01/rdf-schema#label>	"Workshop"@en	
+<http://purl.org/ontology/bibo/CollectedDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"Collected Document"@en	
+<http://purl.org/ontology/bibo/AcademicArticle>	<http://www.w3.org/2000/01/rdf-schema#label>	"Academic Article"@en	
+<http://purl.org/ontology/bibo/Legislation>	<http://www.w3.org/2000/01/rdf-schema#label>	"Legislation"@en	
+<http://purl.org/ontology/bibo/BookSection>	<http://www.w3.org/2000/01/rdf-schema#label>	"Book Section"@en	
+<http://purl.org/ontology/bibo/ThesisDegree>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thesis degree"@en	
+<http://purl.org/ontology/bibo/Hearing>	<http://www.w3.org/2000/01/rdf-schema#label>	"Hearing"@en	
+<http://purl.org/ontology/bibo/Magazine>	<http://www.w3.org/2000/01/rdf-schema#label>	"Magazine"@en	
+<http://purl.org/ontology/bibo/AudioDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"audio document"@en	
+<http://purl.org/ontology/bibo/Article>	<http://www.w3.org/2000/01/rdf-schema#label>	"Article"@en	
+<http://purl.org/ontology/bibo/Bill>	<http://www.w3.org/2000/01/rdf-schema#label>	"Bill"@en	
+<http://purl.org/ontology/bibo/Manuscript>	<http://www.w3.org/2000/01/rdf-schema#label>	"Manuscript"@en	
+<http://purl.org/ontology/bibo/Code>	<http://www.w3.org/2000/01/rdf-schema#label>	"Code"@en	
+<http://purl.org/ontology/bibo/Brief>	<http://www.w3.org/2000/01/rdf-schema#label>	"Brief"@en	
+<http://purl.org/ontology/bibo/ReferenceSource>	<http://www.w3.org/2000/01/rdf-schema#label>	"Reference Source"@en	
+<http://purl.org/ontology/bibo/Newspaper>	<http://www.w3.org/2000/01/rdf-schema#label>	"Newspaper"@en	
+<http://purl.org/ontology/bibo/Specification>	<http://www.w3.org/2000/01/rdf-schema#label>	"Specification"@en	
+<http://purl.org/ontology/bibo/Patent>	<http://www.w3.org/2000/01/rdf-schema#label>	"Patent"@en	
+<http://purl.org/ontology/bibo/CourtReporter>	<http://www.w3.org/2000/01/rdf-schema#label>	"Court Reporter"@en	
+<http://purl.org/ontology/bibo/LegalCaseDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"Legal Case Document"@en	
+<http://purl.org/ontology/bibo/DocumentPart>	<http://www.w3.org/2000/01/rdf-schema#label>	"document part"@en	
+<http://purl.org/ontology/bibo/Film>	<http://www.w3.org/2000/01/rdf-schema#label>	"Film"@en	
+<http://purl.org/ontology/bibo/Proceedings>	<http://www.w3.org/2000/01/rdf-schema#label>	"Proceedings"@en	
+<http://purl.org/ontology/bibo/Periodical>	<http://www.w3.org/2000/01/rdf-schema#label>	"Periodical"@en	
+<http://purl.org/ontology/bibo/Website>	<http://www.w3.org/2000/01/rdf-schema#label>	"Website"@en	
+<http://purl.org/ontology/bibo/Slideshow>	<http://www.w3.org/2000/01/rdf-schema#label>	"Slideshow"@en	
+<http://purl.org/ontology/bibo/Collection>	<http://www.w3.org/2000/01/rdf-schema#label>	"Collection"@en	
+<http://purl.org/ontology/bibo/Webpage>	<http://www.w3.org/2000/01/rdf-schema#label>	"Webpage"@en	
+<http://purl.org/ontology/bibo/Manual>	<http://www.w3.org/2000/01/rdf-schema#label>	"Manual"@en	
+<http://purl.org/ontology/bibo/Note>	<http://www.w3.org/2000/01/rdf-schema#label>	"Note"@en	
+<http://purl.org/ontology/bibo/AudioVisualDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"audio-visual document"@en	
+<http://purl.org/ontology/bibo/Image>	<http://www.w3.org/2000/01/rdf-schema#label>	"Image"@en	
+<http://purl.org/ontology/bibo/Thesis>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thesis"@en	
+<http://purl.org/ontology/bibo/Letter>	<http://www.w3.org/2000/01/rdf-schema#label>	"Letter"@en	
+<http://purl.org/ontology/bibo/EditedBook>	<http://www.w3.org/2000/01/rdf-schema#label>	"Edited Book"@en	
+<http://purl.org/ontology/bibo/Series>	<http://www.w3.org/2000/01/rdf-schema#label>	"Series"@en	
+<http://purl.org/ontology/bibo/Journal>	<http://www.w3.org/2000/01/rdf-schema#label>	"Journal"@en	
+<http://purl.org/ontology/bibo/Standard>	<http://www.w3.org/2000/01/rdf-schema#label>	"Standard"@en	
+<http://purl.org/ontology/bibo/LegalDecision>	<http://www.w3.org/2000/01/rdf-schema#label>	"Decision"@en	
+<http://purl.org/ontology/bibo/Interview>	<http://www.w3.org/2000/01/rdf-schema#label>	"Interview"@en	
+<http://purl.org/ontology/bibo/Slide>	<http://www.w3.org/2000/01/rdf-schema#label>	"Slide"@en	
+<http://purl.org/ontology/bibo/Report>	<http://www.w3.org/2000/01/rdf-schema#label>	"Report"@en	
+<http://purl.org/ontology/bibo/Conference>	<http://www.w3.org/2000/01/rdf-schema#label>	"Conference"@en	
+<http://purl.org/ontology/bibo/Quote>	<http://www.w3.org/2000/01/rdf-schema#label>	"Quote"@en	
+<http://purl.org/ontology/bibo/Excerpt>	<http://www.w3.org/2000/01/rdf-schema#label>	"Excerpt"@en	
+<http://purl.org/ontology/bibo/Issue>	<http://www.w3.org/2000/01/rdf-schema#label>	"Issue"@en	
+<http://www.w3.org/2004/02/skos/core#Concept>	<http://www.w3.org/2000/01/rdf-schema#label>	"Concept"@en	
+<http://purl.obolibrary.org/obo/BFO_0000002>	<http://www.w3.org/2000/01/rdf-schema#label>	"continuant"@en	
+<http://purl.obolibrary.org/obo/BFO_0000003>	<http://www.w3.org/2000/01/rdf-schema#label>	"occurrent"@en	
+<http://purl.obolibrary.org/obo/GO_0016301>	<http://www.w3.org/2000/01/rdf-schema#label>	"kinase activity"	
+<http://purl.obolibrary.org/obo/BFO_0000141>	<http://www.w3.org/2000/01/rdf-schema#label>	"immaterial entity"@en	
+<http://purl.obolibrary.org/obo/IAO_0000078>	<http://www.w3.org/2000/01/rdf-schema#label>	"curation status specification"@en	
+<http://purl.obolibrary.org/obo/BFO_0000034>	<http://www.w3.org/2000/01/rdf-schema#label>	"function"@en	
+<http://purl.obolibrary.org/obo/BFO_0000006>	<http://www.w3.org/2000/01/rdf-schema#label>	"spatial region"@en	
+<http://purl.obolibrary.org/obo/BFO_0000016>	<http://www.w3.org/2000/01/rdf-schema#label>	"disposition"@en	
+<http://purl.obolibrary.org/obo/BFO_0000019>	<http://www.w3.org/2000/01/rdf-schema#label>	"quality"@en	
+<http://purl.obolibrary.org/obo/PATO_0000001>	<http://www.w3.org/2000/01/rdf-schema#label>	"quality"	
+<http://purl.obolibrary.org/obo/BFO_0000040>	<http://www.w3.org/2000/01/rdf-schema#label>	"material entity"@en	
+<http://purl.obolibrary.org/obo/BFO_0000023>	<http://www.w3.org/2000/01/rdf-schema#label>	"role"@en	
+<http://purl.obolibrary.org/obo/GO_0003674>	<http://www.w3.org/2000/01/rdf-schema#label>	"molecular_function"	
+<http://purl.obolibrary.org/obo/GO_0003674>	<http://www.w3.org/2000/01/rdf-schema#label>	"gene product or complex activity"@en	
+<http://purl.obolibrary.org/obo/BFO_0000017>	<http://www.w3.org/2000/01/rdf-schema#label>	"realizable entity"@en	
+<http://purl.obolibrary.org/obo/GO_0008150>	<http://www.w3.org/2000/01/rdf-schema#label>	"biological_process"	
+<http://purl.obolibrary.org/obo/GO_0008150>	<http://www.w3.org/2000/01/rdf-schema#label>	"biological process"@en	
+<http://purl.obolibrary.org/obo/BFO_0000020>	<http://www.w3.org/2000/01/rdf-schema#label>	"specifically dependent continuant"@en	
+<http://purl.obolibrary.org/obo/BFO_0000004>	<http://www.w3.org/2000/01/rdf-schema#label>	"independent continuant"@en	
+<http://purl.obolibrary.org/obo/BFO_0000015>	<http://www.w3.org/2000/01/rdf-schema#label>	"process"@en	
+<http://www.w3.org/2006/vcard/ns#Geo>	<http://www.w3.org/2000/01/rdf-schema#label>	"Geo"@en	
+<http://www.w3.org/2006/vcard/ns#Calendar>	<http://www.w3.org/2000/01/rdf-schema#label>	"Calendar"@en	
+<http://www.w3.org/2006/vcard/ns#Explanatory>	<http://www.w3.org/2000/01/rdf-schema#label>	"Explanatory"@en	
+<http://www.w3.org/2006/vcard/ns#Communication>	<http://www.w3.org/2000/01/rdf-schema#label>	"Communication"@en	
+<http://www.w3.org/2006/vcard/ns#Identification>	<http://www.w3.org/2000/01/rdf-schema#label>	"Identification"@en	
+<http://www.w3.org/2006/vcard/ns#Geographical>	<http://www.w3.org/2000/01/rdf-schema#label>	"Geographical"@en	
+<http://www.w3.org/2006/vcard/ns#Security>	<http://www.w3.org/2000/01/rdf-schema#label>	"Security"@en	
+<http://www.w3.org/2006/vcard/ns#TimeZone>	<http://www.w3.org/2000/01/rdf-schema#label>	"Time Zone"@en	
+<http://www.w3.org/2006/vcard/ns#Organizational>	<http://www.w3.org/2000/01/rdf-schema#label>	"Organizational"@en	
+<http://www.w3.org/2006/vcard/ns#Language>	<http://www.w3.org/2000/01/rdf-schema#label>	"Language"@en	
+<http://www.w3.org/2006/vcard/ns#Addressing>	<http://www.w3.org/2000/01/rdf-schema#label>	"Addressing"@en	

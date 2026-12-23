@@ -1,0 +1,107 @@
+?cls	?def	?xrefs
+<http://purl.org/ontology/bibo/Series>		
+<http://www.w3.org/2006/vcard/ns#Communication>		
+<http://usefulinc.com/ns/doap#Project>		
+<http://purl.org/ontology/bibo/CourtReporter>		
+<http://purl.obolibrary.org/obo/BFO_0000006>		
+<http://purl.org/ontology/bibo/Chapter>		
+<http://purl.org/ontology/bibo/Code>		
+<http://purl.obolibrary.org/obo/BFO_0000034>		
+<http://purl.org/ontology/bibo/Legislation>		
+<http://purl.org/ontology/bibo/Journal>		
+<http://purl.org/ontology/bibo/Bill>		
+<http://purl.org/ontology/bibo/Letter>		
+<http://purl.org/ontology/bibo/ThesisDegree>		
+<http://www.w3.org/2006/vcard/ns#Identification>		
+<http://purl.org/ontology/bibo/Collection>		
+<http://purl.org/ontology/bibo/Issue>		
+<http://xmlns.com/foaf/0.1/Group>		
+<http://www.w3.org/2006/vcard/ns#Geographical>		
+<http://www.w3.org/2006/vcard/ns#Security>		
+<http://xmlns.com/foaf/0.1/Organization>		
+<http://purl.obolibrary.org/obo/BFO_0000003>	"An entity that has temporal parts and that happens, unfolds or develops through time."@en	
+<http://purl.obolibrary.org/obo/IAO_0000078>	"The curation status of the term. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value."@en	
+<http://purl.obolibrary.org/obo/BFO_0000015>	"p is a process = Def. p is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t. (axiom label in BFO2 Reference: [083-003])"@en	
+<http://purl.org/ontology/bibo/Map>		
+<http://xmlns.com/foaf/0.1/Image>		
+<http://purl.org/ontology/bibo/Statute>		
+<http://purl.org/ontology/bibo/Excerpt>		
+<http://purl.org/ontology/bibo/Note>		
+<http://purl.org/ontology/bibo/Workshop>		
+<http://purl.org/ontology/bibo/LegalCaseDocument>		
+<http://purl.org/ontology/bibo/Performance>		
+<http://www.w3.org/2000/01/rdf-schema#Resource>		
+<http://purl.org/ontology/bibo/Hearing>		
+<http://purl.obolibrary.org/obo/BFO_0000023>	"A realizable entity  the manifestation of which brings about some result or end that is not essential to a continuant  in virtue of the kind of thing that it is but that can be served or participated in by that kind of continuant  in some kinds of natural, social or institutional contexts."@en	
+<http://purl.obolibrary.org/obo/VIVO_0000000>		
+<http://purl.org/ontology/bibo/Proceedings>		
+<http://purl.org/ontology/bibo/PersonalCommunicationDocument>		
+<http://web.resource.org/cc/License>		
+<http://purl.org/ontology/bibo/EditedBook>		
+<http://purl.org/ontology/bibo/Thesis>		
+<http://purl.org/ontology/bibo/Article>		
+<http://purl.org/ontology/bibo/ReferenceSource>		
+<http://purl.obolibrary.org/obo/PATO_0000001>		
+<http://purl.org/ontology/bibo/Report>		
+<http://www.w3.org/2004/02/skos/core#Concept>		
+<http://purl.obolibrary.org/obo/BFO_0000019>		
+<http://purl.obolibrary.org/obo/GO_0003674>		
+<http://purl.org/ontology/bibo/Interview>		
+<http://purl.org/ontology/bibo/AcademicArticle>		
+<http://purl.org/ontology/bibo/Manual>		
+<http://purl.org/ontology/bibo/Specification>		
+<http://xmlns.com/foaf/0.1/Agent>		
+<http://purl.obolibrary.org/obo/BFO_0000017>	"A specifically dependent continuant  that inheres in continuant  entities and are not exhibited in full at every time in which it inheres in an entity or group of entities. The exhibition or actualization of a realizable entity is a particular manifestation, functioning or process that occurs under certain circumstances."@en	
+<http://purl.org/ontology/bibo/Periodical>		
+<http://purl.org/ontology/bibo/DocumentStatus>		
+<http://purl.org/ontology/bibo/AudioDocument>		
+<http://www.w3.org/2006/vcard/ns#Language>		
+<http://purl.org/ontology/bibo/Conference>		
+<http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>		
+<http://xmlns.com/wordnet/1.6/Project>		
+<http://purl.org/ontology/bibo/Document>		
+<http://www.w3.org/2002/07/owl#Thing>		
+<http://purl.org/ontology/bibo/CollectedDocument>		
+<http://purl.org/ontology/bibo/Quote>		
+<http://purl.org/ontology/bibo/Newspaper>		
+<http://usefulinc.com/ns/doap#Repository>		
+<http://www.w3.org/2006/vcard/ns#Calendar>		
+<http://purl.org/ontology/bibo/Brief>		
+<http://purl.org/ontology/bibo/Film>		
+<http://purl.org/ontology/bibo/Image>		
+<http://www.w3.org/2006/vcard/ns#TimeZone>		
+<http://www.w3.org/2006/vcard/ns#Organizational>		
+<http://purl.org/ontology/bibo/Book>		
+<http://purl.org/ontology/bibo/Manuscript>		
+<http://schema.org/Person>		
+<http://purl.org/ontology/bibo/LegalDocument>		
+<http://purl.org/ontology/bibo/Magazine>		
+<http://purl.org/NET/c4dm/event.owl#Event>		
+<http://purl.org/ontology/bibo/Event>		
+<http://xmlns.com/foaf/0.1/Project>		
+<http://purl.obolibrary.org/obo/BFO_0000002>	"An entity that exists in full at any time in which it exists at all, persists through time while maintaining its identity and has no temporal parts."@en	
+<http://www.w3.org/2006/vcard/ns#Geo>		
+<http://purl.org/ontology/bibo/Webpage>		
+<http://purl.org/ontology/bibo/LegalDecision>		
+<http://purl.org/ontology/bibo/Slide>		
+<http://purl.obolibrary.org/obo/BFO_0000016>		
+<http://web.resource.org/cc/Work>		
+<http://purl.org/ontology/bibo/DocumentPart>		
+<http://purl.org/ontology/bibo/Standard>		
+<http://purl.obolibrary.org/obo/BFO_0000141>		
+<http://purl.obolibrary.org/obo/GO_0008150>		
+<http://purl.org/ontology/bibo/Patent>		
+<http://xmlns.com/foaf/0.1/Person>		
+<http://purl.obolibrary.org/obo/BFO_0000020>	"b is a specifically dependent continuant = Def. b is a continuant & there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence. (axiom label in BFO2 Reference: [050-003])"@en	
+<http://purl.obolibrary.org/obo/BFO_0000004>	"b is an independent continuant = Def. b is a continuant which is such that there is no c and no t such that b s-depends_on c at t. (axiom label in BFO2 Reference: [017-002])"@en	
+<http://purl.org/ontology/bibo/Slideshow>		
+<http://purl.org/dc/terms/Agent>		
+<http://purl.org/ontology/bibo/Website>		
+<http://xmlns.com/foaf/0.1/Document>		
+<http://purl.org/ontology/bibo/BookSection>		
+<http://www.w3.org/2006/vcard/ns#Addressing>		
+<http://purl.org/ontology/bibo/AudioVisualDocument>		
+<http://www.w3.org/2006/vcard/ns#Explanatory>		
+<http://purl.obolibrary.org/obo/BFO_0000040>	"An independent continuant that is spatially extended whose identity is independent of that of other entities and can be maintained through time."@en	
+<http://purl.obolibrary.org/obo/GO_0016301>		
+<http://www.w3.org/2000/10/swap/pim/contact#Person>		

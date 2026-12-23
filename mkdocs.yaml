@@ -39,3 +39,8 @@ nav:
           - Your ODK Repository Overview: odk-workflows/RepositoryFileStructure.md 
       - Contributing: contributing.md
 
+exclude_docs: |
+  qc/index.html
+  qc/reports/**
+hooks:
+  - scripts/copy-qc-dashboard.py
