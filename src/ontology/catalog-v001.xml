@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <group id="odk-managed-catalog" prefer="public">
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/ro_import.owl" uri="imports/ro_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/skos_import.owl" uri="imports/skos_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/bibo_import.owl" uri="imports/bibo_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/doap_import.owl" uri="imports/doap_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/vann_import.owl" uri="imports/vann_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/foaf_import.owl" uri="imports/foaf_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/vitro_import.owl" uri="imports/vitro_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/statistics_import.owl" uri="imports/statistics_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/vivo/imports/study_protocol_import.owl" uri="imports/study_protocol_import.owl"/>
+  </group>
+</catalog>

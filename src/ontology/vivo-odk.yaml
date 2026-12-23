@@ -1,0 +1,111 @@
+## Ontology metadata ##
+
+id: vivo
+
+title: The VIVO Ontology
+
+description: >
+  The VIVO ontology represents researchers, their activities,
+  research outputs, expertise, organizations, and scholarly
+  relationships.
+
+creators:
+  - "VIVO ontology working group"
+
+license: https://creativecommons.org/publicdomain/mark/1.0/
+
+
+## General ODK settings ##
+
+repo: vivo-odk
+
+github_org: abdoudesouki
+
+git_user: abdoudesouki
+
+git_main_branch: main
+
+ci:
+  - github_actions
+
+documentation:
+  documentation_system: mkdocs
+
+export_formats:
+  - owl
+  - ttl
+  # Enable after validating compatibility:
+  # - obo
+
+reasoner: ELK
+
+release_artefacts:
+  - full
+  - base
+  - simple
+
+primary_release: full
+
+create_obo_metadata: false
+
+# Preserve VIVO's original ontology namespace.
+# The namespace must also be maintained in vivo-edit.owl.
+
+
+## Import management ##
+
+use_edit_file_imports: true
+
+use_custom_import_module: false
+
+import_group:
+  products:
+
+    - id: ro
+      mirror_from: http://purl.obolibrary.org/obo/ro.owl
+
+    - id: skos
+      mirror_from: http://www.w3.org/2009/08/skos-reference/skos.rdf
+
+    - id: bibo
+      mirror_from: http://purl.org/ontology/bibo/bibo.owl
+
+    - id: doap
+      mirror_from: https://raw.githubusercontent.com/edumbill/doap/master/schema/doap.rdf
+
+    - id: vann
+      mirror_from: https://vocab.org/vann/vann-vocab-20100607.rdf
+
+    - id: foaf
+      mirror_from: https://xmlns.com/foaf/spec/20140114.rdf
+
+    # - id: geopolitical
+      # mirror_from: http://aims.fao.org/aos/geopolitical.owl
+
+    - id: vitro
+      mirror_from: https://raw.githubusercontent.com/vivo-project/Vitro/main/api/src/main/resources/rdf/ontology/vitro.owl
+
+    - id: statistics
+      mirror_from: http://purl.org/net/OCRe/statistics.owl
+
+    - id: study_protocol
+      mirror_from: http://purl.org/net/OCRe/study_protocol.owl
+
+
+## ROBOT settings ##
+
+robot_java_args: '-Xmx16G'
+
+robot_report:
+  use_labels: true
+  fail_on: ERROR
+  custom_profile: true
+  report_on:
+    - edit
+
+
+## Workflows ##
+
+workflows:
+  - docs
+  - qc
