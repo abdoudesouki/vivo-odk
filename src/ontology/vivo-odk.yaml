@@ -79,9 +79,15 @@ import_group:
     - id: foaf
       mirror_from: https://xmlns.com/foaf/spec/20140114.rdf
 
-    # - id: geopolitical
-      # mirror_from: http://aims.fao.org/aos/geopolitical.owl
+    - id: geopolitical
+      mirror_from: custom
 
+    - id: dcterms
+      mirror_from: custom
+
+    - id: vcard
+      mirror_from: http://www.w3.org/2006/vcard/ns#
+      
     - id: vitro
       mirror_from: https://raw.githubusercontent.com/vivo-project/Vitro/main/api/src/main/resources/rdf/ontology/vitro.owl
 

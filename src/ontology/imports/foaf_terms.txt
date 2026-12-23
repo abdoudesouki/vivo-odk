@@ -1,0 +1,4 @@
+http://xmlns.com/foaf/0.1/Agent
+http://xmlns.com/foaf/0.1/Group
+http://xmlns.com/foaf/0.1/Organization
+http://xmlns.com/foaf/0.1/Person

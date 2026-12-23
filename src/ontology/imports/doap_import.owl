@@ -1,12 +1,164 @@
-Prefix(:=<http://purl.obolibrary.org/obo/vivo/imports/doap_import.owl>)
-Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(:=<http://purl.obolibrary.org/obo/vivo/imports/doap_import.owl#>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
 Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
-Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
+
 
 Ontology(<http://purl.obolibrary.org/obo/vivo/imports/doap_import.owl>
-# This is a placeholder, it will be regenerated when makefile is first executed.
+<http://purl.obolibrary.org/obo/vivo/releases/2026-12-23/imports/doap_import.owl>
+Annotation(owl:versionInfo "2026-12-23")
+
+Declaration(Class(<http://purl.org/dc/terms/Agent>))
+Declaration(Class(<http://schema.org/Person>))
+Declaration(Class(<http://usefulinc.com/ns/doap#Project>))
+Declaration(Class(<http://usefulinc.com/ns/doap#Repository>))
+Declaration(Class(<http://www.w3.org/2000/10/swap/pim/contact#Person>))
+Declaration(Class(<http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Agent>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Person>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Project>))
+Declaration(Class(<http://xmlns.com/wordnet/1.6/Project>))
+Declaration(ObjectProperty(<http://usefulinc.com/ns/doap#repository>))
+Declaration(ObjectProperty(<http://usefulinc.com/ns/doap#repositoryOf>))
+Declaration(ObjectProperty(<http://xmlns.com/foaf/0.1/made>))
+Declaration(ObjectProperty(<http://xmlns.com/foaf/0.1/maker>))
+Declaration(ObjectProperty(<http://xmlns.com/foaf/0.1/mbox>))
+Declaration(DataProperty(<http://xmlns.com/foaf/0.1/name>))
+Declaration(NamedIndividual(<http://usefulinc.com/ns/doap#>))
+Declaration(NamedIndividual(<mailto:edd@usefulinc.com>))
+Declaration(AnnotationProperty(<http://usefulinc.com/ns/doap#bug-database>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://usefulinc.com/ns/doap#bug-database> (bug database)
+
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#bug-database> "Fehlerdatenbank"@de)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#bug-database> "base de dados de bugs"@pt)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#bug-database> "base de datos de bugs"@es)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#bug-database> "bug database"@en)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#bug-database> "databáze chyb"@cs)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#bug-database> "suivi des bugs"@fr)
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://usefulinc.com/ns/doap#repository> (úložiště)
+
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repository> "Repository"@de)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repository> "dépôt"@fr)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repository> "repositorio"@es)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repository> "repository"@en)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repository> "repositório"@pt)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repository> "úložiště"@cs)
+InverseObjectProperties(<http://usefulinc.com/ns/doap#repository> <http://usefulinc.com/ns/doap#repositoryOf>)
+ObjectPropertyDomain(<http://usefulinc.com/ns/doap#repository> <http://usefulinc.com/ns/doap#Project>)
+ObjectPropertyRange(<http://usefulinc.com/ns/doap#repository> <http://usefulinc.com/ns/doap#Repository>)
+
+# Object Property: <http://usefulinc.com/ns/doap#repositoryOf> (repository of)
+
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#repositoryOf> "repository of"@en)
+ObjectPropertyDomain(<http://usefulinc.com/ns/doap#repositoryOf> <http://usefulinc.com/ns/doap#Repository>)
+ObjectPropertyRange(<http://usefulinc.com/ns/doap#repositoryOf> <http://usefulinc.com/ns/doap#Project>)
+
+# Object Property: <http://xmlns.com/foaf/0.1/made> (made)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/made> "made")
+InverseObjectProperties(<http://xmlns.com/foaf/0.1/made> <http://xmlns.com/foaf/0.1/maker>)
+ObjectPropertyDomain(<http://xmlns.com/foaf/0.1/made> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://xmlns.com/foaf/0.1/maker> (maker)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/maker> "maker")
+ObjectPropertyRange(<http://xmlns.com/foaf/0.1/maker> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Object Property: <http://xmlns.com/foaf/0.1/mbox> (personal mailbox)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/mbox> "personal mailbox")
+InverseFunctionalObjectProperty(<http://xmlns.com/foaf/0.1/mbox>)
+ObjectPropertyDomain(<http://xmlns.com/foaf/0.1/mbox> <http://xmlns.com/foaf/0.1/Agent>)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <http://xmlns.com/foaf/0.1/name> (name)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/name> "name")
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.org/dc/terms/Agent> (<http://purl.org/dc/terms/Agent>)
+
+EquivalentClasses(<http://purl.org/dc/terms/Agent> <http://xmlns.com/foaf/0.1/Agent>)
+
+# Class: <http://schema.org/Person> (<http://schema.org/Person>)
+
+EquivalentClasses(<http://schema.org/Person> <http://xmlns.com/foaf/0.1/Person>)
+
+# Class: <http://usefulinc.com/ns/doap#Project> (Proyecto)
+
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Project> "Project"@en)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Project> "Projekt"@cs)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Project> "Projekt"@de)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Project> "Projet"@fr)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Project> "Projeto"@pt)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Project> "Proyecto"@es)
+SubClassOf(<http://usefulinc.com/ns/doap#Project> <http://xmlns.com/foaf/0.1/Project>)
+SubClassOf(<http://usefulinc.com/ns/doap#Project> <http://xmlns.com/wordnet/1.6/Project>)
+
+# Class: <http://usefulinc.com/ns/doap#Repository> (Repositório)
+
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Repository> "Dépôt"@fr)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Repository> "Repositorio"@es)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Repository> "Repository"@de)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Repository> "Repository"@en)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Repository> "Repositório"@pt)
+AnnotationAssertion(rdfs:label <http://usefulinc.com/ns/doap#Repository> "Úložiště"@cs)
+
+# Class: <http://www.w3.org/2000/10/swap/pim/contact#Person> (<http://www.w3.org/2000/10/swap/pim/contact#Person>)
+
+EquivalentClasses(<http://www.w3.org/2000/10/swap/pim/contact#Person> <http://xmlns.com/foaf/0.1/Person>)
+
+# Class: <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> (Spatial Thing)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing> "Spatial Thing")
+
+# Class: <http://xmlns.com/foaf/0.1/Agent> (Agent)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/Agent> "Agent")
+
+# Class: <http://xmlns.com/foaf/0.1/Person> (Person)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/Person> "Person")
+SubClassOf(<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing>)
+SubClassOf(<http://xmlns.com/foaf/0.1/Person> <http://xmlns.com/foaf/0.1/Agent>)
+DisjointClasses(<http://xmlns.com/foaf/0.1/Person> <http://xmlns.com/foaf/0.1/Project>)
+
+# Class: <http://xmlns.com/foaf/0.1/Project> (Project)
+
+AnnotationAssertion(rdfs:label <http://xmlns.com/foaf/0.1/Project> "Project")
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <http://usefulinc.com/ns/doap#> (<http://usefulinc.com/ns/doap#>)
+
+ObjectPropertyAssertion(<http://xmlns.com/foaf/0.1/maker> <http://usefulinc.com/ns/doap#> _:genid2147483648)
+
+
+ClassAssertion(<http://xmlns.com/foaf/0.1/Person> _:genid2147483648)
+ObjectPropertyAssertion(<http://xmlns.com/foaf/0.1/mbox> _:genid2147483648 <mailto:edd@usefulinc.com>)
+DataPropertyAssertion(<http://xmlns.com/foaf/0.1/name> _:genid2147483648 "Edd Wilder-James")
 )

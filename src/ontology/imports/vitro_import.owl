@@ -1,12 +1,125 @@
-Prefix(:=<http://purl.obolibrary.org/obo/vivo/imports/vitro_import.owl>)
-Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(:=<http://purl.obolibrary.org/obo/vivo/imports/vitro_import.owl#>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
 Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
-Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
+
 
 Ontology(<http://purl.obolibrary.org/obo/vivo/imports/vitro_import.owl>
-# This is a placeholder, it will be regenerated when makefile is first executed.
+<http://purl.obolibrary.org/obo/vivo/releases/2026-12-23/imports/vitro_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo//vivotest/releases/2026-06-08/imports/vitro_import.owl>)
+Annotation(owl:versionInfo "2026-12-23")
+
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Addressing>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Calendar>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Communication>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Explanatory>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Geo>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Geographical>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Identification>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Language>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Organizational>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#Security>))
+Declaration(Class(<http://www.w3.org/2006/vcard/ns#TimeZone>))
+Declaration(DataProperty(<http://www.w3.org/2006/vcard/ns#geo>))
+Declaration(DataProperty(<http://www.w3.org/2006/vcard/ns#language>))
+Declaration(DataProperty(<http://www.w3.org/2006/vcard/ns#sortAs>))
+Declaration(DataProperty(<http://www.w3.org/2006/vcard/ns#timeZone>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
+Declaration(Datatype(rdfs:Literal))
+Declaration(Datatype(xsd:anyURI))
+Declaration(Datatype(xsd:string))
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <http://www.w3.org/2006/vcard/ns#geo> (geo)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#geo> "geo"@en)
+DataPropertyDomain(<http://www.w3.org/2006/vcard/ns#geo> <http://www.w3.org/2006/vcard/ns#Geo>)
+DataPropertyRange(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI)
+
+# Data Property: <http://www.w3.org/2006/vcard/ns#language> (has language)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#language> "has language"@en)
+DataPropertyRange(<http://www.w3.org/2006/vcard/ns#language> xsd:string)
+
+# Data Property: <http://www.w3.org/2006/vcard/ns#sortAs> (sort as)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#sortAs> "sort as"@en)
+DataPropertyRange(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string)
+
+# Data Property: <http://www.w3.org/2006/vcard/ns#timeZone> (timezone)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#timeZone> "timezone"@en)
+DataPropertyDomain(<http://www.w3.org/2006/vcard/ns#timeZone> <http://www.w3.org/2006/vcard/ns#TimeZone>)
+DataPropertyRange(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://www.w3.org/2006/vcard/ns#Addressing> (Addressing)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Addressing> "Addressing"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Addressing> ObjectUnionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#language> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#language>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Calendar> (Calendar)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Calendar> "Calendar"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Calendar> ObjectIntersectionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Communication> (Communication)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Communication> "Communication"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Communication> ObjectUnionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#language> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#language>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Explanatory> (Explanatory)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Explanatory> "Explanatory"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Explanatory> ObjectUnionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#language> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#language>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Geo> (Geo)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Geo> "Geo"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Geo> ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMinCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)))
+SubClassOf(<http://www.w3.org/2006/vcard/ns#Geo> <http://www.w3.org/2006/vcard/ns#Geographical>)
+
+# Class: <http://www.w3.org/2006/vcard/ns#Geographical> (Geographical)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Geographical> "Geographical"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Geographical> ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>)))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Identification> (Identification)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Identification> "Identification"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Identification> ObjectUnionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#language> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#language>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Language> (Language)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Language> "Language"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Language> ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#language> xsd:string) DataExactCardinality(1 <http://www.w3.org/2006/vcard/ns#language>)))
+SubClassOf(<http://www.w3.org/2006/vcard/ns#Language> <http://www.w3.org/2006/vcard/ns#Communication>)
+
+# Class: <http://www.w3.org/2006/vcard/ns#Organizational> (Organizational)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Organizational> "Organizational"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Organizational> ObjectIntersectionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#language> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#language>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#Security> (Security)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#Security> "Security"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#Security> ObjectIntersectionOf(ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#geo> xsd:anyURI) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#geo>)) ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)) ObjectIntersectionOf(DataAllValuesFrom(<http://www.w3.org/2006/vcard/ns#sortAs> xsd:string) DataMaxCardinality(1 <http://www.w3.org/2006/vcard/ns#sortAs>))))
+
+# Class: <http://www.w3.org/2006/vcard/ns#TimeZone> (Time Zone)
+
+AnnotationAssertion(rdfs:label <http://www.w3.org/2006/vcard/ns#TimeZone> "Time Zone"@en)
+EquivalentClasses(<http://www.w3.org/2006/vcard/ns#TimeZone> ObjectIntersectionOf(DataSomeValuesFrom(<http://www.w3.org/2006/vcard/ns#timeZone> xsd:string) DataMinCardinality(1 <http://www.w3.org/2006/vcard/ns#timeZone>)))
+SubClassOf(<http://www.w3.org/2006/vcard/ns#TimeZone> <http://www.w3.org/2006/vcard/ns#Geographical>)
+
+
 )

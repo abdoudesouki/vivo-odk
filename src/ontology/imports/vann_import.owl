@@ -1,12 +1,55 @@
-Prefix(:=<http://purl.obolibrary.org/obo/vivo/imports/vann_import.owl>)
-Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(:=<http://purl.obolibrary.org/obo/vivo/imports/vann_import.owl#>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
 Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
-Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
+
 
 Ontology(<http://purl.obolibrary.org/obo/vivo/imports/vann_import.owl>
-# This is a placeholder, it will be regenerated when makefile is first executed.
+<http://purl.obolibrary.org/obo/vivo/releases/2026-12-23/imports/vann_import.owl>
+Annotation(owl:versionInfo "2026-12-23")
+
+Declaration(Class(<http://web.resource.org/cc/License>))
+Declaration(Class(<http://web.resource.org/cc/Work>))
+Declaration(Class(<http://xmlns.com/foaf/0.1/Person>))
+Declaration(NamedIndividual(<http://creativecommons.org/licenses/by/1.0/>))
+Declaration(NamedIndividual(<http://iandavis.com/id/me>))
+Declaration(NamedIndividual(<https://vocab.org/vann/vann-vocab-20100607.rdf>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/title>))
+Declaration(AnnotationProperty(<http://purl.org/vocab/vann/preferredNamespacePrefix>))
+Declaration(AnnotationProperty(<http://purl.org/vocab/vann/preferredNamespaceUri>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://purl.org/vocab/vann/preferredNamespacePrefix> (Preferred Namespace Prefix)
+
+AnnotationAssertion(rdfs:label <http://purl.org/vocab/vann/preferredNamespacePrefix> "Preferred Namespace Prefix"@en)
+
+# Annotation Property: <http://purl.org/vocab/vann/preferredNamespaceUri> (Preferred Namespace Uri)
+
+AnnotationAssertion(rdfs:label <http://purl.org/vocab/vann/preferredNamespaceUri> "Preferred Namespace Uri"@en)
+
+
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <http://creativecommons.org/licenses/by/1.0/> (<http://creativecommons.org/licenses/by/1.0/>)
+
+ClassAssertion(<http://web.resource.org/cc/License> <http://creativecommons.org/licenses/by/1.0/>)
+
+# Individual: <http://iandavis.com/id/me> (<http://iandavis.com/id/me>)
+
+ClassAssertion(<http://xmlns.com/foaf/0.1/Person> <http://iandavis.com/id/me>)
+
+# Individual: <https://vocab.org/vann/vann-vocab-20100607.rdf> (<https://vocab.org/vann/vann-vocab-20100607.rdf>)
+
+ClassAssertion(<http://web.resource.org/cc/Work> <https://vocab.org/vann/vann-vocab-20100607.rdf>)
+
+
 )
