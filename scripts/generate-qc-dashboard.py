@@ -5,12 +5,16 @@ from pathlib import Path
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parent.parent
-REPORT_DIR = ROOT / "src/ontology/reports"
-OUTPUT_DIR = ROOT / "docs/qc"
+
+# ODK QC reports
+REPORT_DIR = ROOT / "src" / "ontology" / "reports"
+
+# Dashboard output
+OUTPUT_DIR = ROOT / "docs" / "qc"
+DOWNLOAD_DIR = OUTPUT_DIR / "reports"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
-
 
 def read_tsv(filename):
     path = REPORT_DIR / filename
