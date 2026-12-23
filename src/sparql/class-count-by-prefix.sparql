@@ -1,10 +1,36 @@
 prefix owl: <http://www.w3.org/2002/07/owl#>
-prefix obo: <http://purl.obolibrary.org/obo/>
 
-SELECT ?prefix (COUNT(DISTINCT ?cls) AS ?numberOfClasses) WHERE 
-{
-  ?cls a owl:Class .
-  FILTER (!isBlank(?cls))
-  BIND( STRBEFORE(STRAFTER(str(?cls),"http://purl.obolibrary.org/obo/"), "_") AS ?prefix)
+SELECT ?prefix (COUNT(DISTINCT ?cls) AS ?numberOfClasses)
+WHERE {
+    ?cls a owl:Class .
+    FILTER (!isBlank(?cls))
+
+    BIND(STR(?cls) AS ?iri)
+
+    BIND(
+        IF(STRSTARTS(?iri, "http://purl.obolibrary.org/obo/"),
+            STRBEFORE(
+                STRAFTER(?iri, "http://purl.obolibrary.org/obo/"),
+                "_"
+            ),
+        IF(STRSTARTS(?iri, "http://vivoweb.org/ontology/core#"),
+            "vivo",
+        IF(STRSTARTS(?iri, "http://xmlns.com/foaf/0.1/"),
+            "foaf",
+        IF(STRSTARTS(?iri, "http://purl.org/ontology/bibo/"),
+            "bibo",
+        IF(STRSTARTS(?iri, "http://www.w3.org/2004/02/skos/core#"),
+            "skos",
+        IF(STRSTARTS(?iri, "http://vitro.mannlib.cornell.edu/ns/vitro/"),
+            "vitro",
+        IF(STRSTARTS(?iri, "http://www.w3.org/2002/07/owl#"),
+            "owl",
+        IF(STRSTARTS(?iri, "http://www.w3.org/2000/01/rdf-schema#"),
+            "rdfs",
+            "other"
+        ))))))))
+        AS ?prefix
+    )
 }
 GROUP BY ?prefix
+ORDER BY ?prefix
