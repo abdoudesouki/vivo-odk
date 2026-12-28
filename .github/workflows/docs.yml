@@ -25,35 +25,43 @@ jobs:
         id: sparql_reports
         continue-on-error: true
         run: |
-          cd src/ontology
-          make custom_reports IMP=false PAT=false MIR=false
-   
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/work" \
+            -w /work/src/ontology \
+            obolibrary/odkfull:v1.6.1 \
+            make custom_reports IMP=false PAT=false MIR=false
+
+      # 3. Generate ROBOT ontology reports
       - name: Generate ROBOT ontology reports
+        id: robot_reports
         continue-on-error: true
         run: |
-          cd src/ontology
-          make robot_reports REPORT_FAIL_ON=NONE IMP=false PAT=false MIR=false
-      # 3. Run SPARQL validation
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/work" \
+            -w /work/src/ontology \
+            obolibrary/odkfull:v1.6.1 \
+            make robot_reports REPORT_FAIL_ON=NONE IMP=false PAT=false MIR=false
+
+      # 4. Run SPARQL validation
       - name: SPARQL validation
         id: sparql_validation
         continue-on-error: true
         run: |
-          cd src/ontology
-          make sparql_test IMP=false PAT=false MIR=false
-
-      # 4. Run ROBOT ontology reports
-      - name: ROBOT ontology reports
-        id: robot_reports
-        continue-on-error: true
-        run: |
-          cd src/ontology
-          make robot_reports IMP=false PAT=false MIR=false
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/work" \
+            -w /work/src/ontology \
+            obolibrary/odkfull:v1.6.1 \
+            make sparql_test IMP=false PAT=false MIR=false
 
       # 5. Generate QC dashboard
       - name: Generate QC dashboard
         if: always()
         run: |
+          echo "Checking generated reports..."
+          ls -lah src/ontology/reports/
           python3 scripts/generate-qc-dashboard.py
+          echo "Checking dashboard..."
+          ls -lah docs/qc/
 
       # 6. Build and deploy documentation
       - name: Deploy documentation
@@ -72,5 +80,5 @@ jobs:
           echo "| Check | Result |" >> $GITHUB_STEP_SUMMARY
           echo "|---|---|" >> $GITHUB_STEP_SUMMARY
           echo "| SPARQL reports | ${{ steps.sparql_reports.outcome }} |" >> $GITHUB_STEP_SUMMARY
-          echo "| SPARQL validation | ${{ steps.sparql_validation.outcome }} |" >> $GITHUB_STEP_SUMMARY
           echo "| ROBOT reports | ${{ steps.robot_reports.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| SPARQL validation | ${{ steps.sparql_validation.outcome }} |" >> $GITHUB_STEP_SUMMARY

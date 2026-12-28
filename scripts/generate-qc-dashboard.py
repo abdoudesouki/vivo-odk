@@ -25,7 +25,24 @@ def read_tsv(filename):
         reader = csv.DictReader(f, delimiter="\t")
         return reader.fieldnames or [], list(reader)
 
+print("ROOT:", ROOT)
+print("REPORT_DIR:", REPORT_DIR)
+print("REPORT_DIR exists:", REPORT_DIR.exists())
 
+for filename in [
+    "basic-report.tsv",
+    "class-count-by-prefix.tsv",
+    "edges.tsv",
+    "synonyms.tsv",
+    "xrefs.tsv",
+]:
+    headers, rows = read_tsv(filename)
+    print(f"\n{filename}")
+    print("Headers:", headers)
+    print("Rows:", len(rows))
+    if rows:
+        print("First row:", rows[0])
+        
 def display_table(filename, title, max_rows=100):
     headers, rows = read_tsv(filename)
 
