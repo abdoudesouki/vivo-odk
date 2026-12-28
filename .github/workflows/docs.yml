@@ -1,4 +1,4 @@
-name: Docs
+name: VIVO Documentation and QC
 
 on:
   workflow_dispatch:
@@ -11,25 +11,66 @@ permissions:
 
 jobs:
   build:
-    name: Generate QC dashboard and deploy documentation
+    name: QC Dashboard and Documentation
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6.1
 
     steps:
-      - name: Checkout main
+
+      # 1. Checkout repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate ODK SPARQL reports
+      # 2. Generate SPARQL reports
+      - name: Generate SPARQL reports
+        id: sparql_reports
+        continue-on-error: true
         run: |
           cd src/ontology
           make custom_reports IMP=false PAT=false MIR=false
+   
+      - name: Generate ROBOT ontology reports
+        continue-on-error: true
+        run: |
+          cd src/ontology
+          make robot_reports REPORT_FAIL_ON=NONE IMP=false PAT=false MIR=false
+      # 3. Run SPARQL validation
+      - name: SPARQL validation
+        id: sparql_validation
+        continue-on-error: true
+        run: |
+          cd src/ontology
+          make sparql_test IMP=false PAT=false MIR=false
 
+      # 4. Run ROBOT ontology reports
+      - name: ROBOT ontology reports
+        id: robot_reports
+        continue-on-error: true
+        run: |
+          cd src/ontology
+          make robot_reports IMP=false PAT=false MIR=false
+
+      # 5. Generate QC dashboard
       - name: Generate QC dashboard
+        if: always()
         run: |
           python3 scripts/generate-qc-dashboard.py
 
+      # 6. Build and deploy documentation
       - name: Deploy documentation
+        if: always()
         uses: mhausenblas/mkdocs-deploy-gh-pages@master
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CONFIG_FILE: mkdocs.yaml
+
+      # 7. Summarize QC status
+      - name: QC execution summary
+        if: always()
+        run: |
+          echo "## VIVO Ontology QC Summary" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| Check | Result |" >> $GITHUB_STEP_SUMMARY
+          echo "|---|---|" >> $GITHUB_STEP_SUMMARY
+          echo "| SPARQL reports | ${{ steps.sparql_reports.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| SPARQL validation | ${{ steps.sparql_validation.outcome }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| ROBOT reports | ${{ steps.robot_reports.outcome }} |" >> $GITHUB_STEP_SUMMARY

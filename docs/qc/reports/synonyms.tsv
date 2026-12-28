@@ -47,8 +47,8 @@
 <http://purl.org/ontology/bibo/Patent>	<http://www.w3.org/2000/01/rdf-schema#label>	"Patent"@en	
 <http://purl.org/ontology/bibo/CourtReporter>	<http://www.w3.org/2000/01/rdf-schema#label>	"Court Reporter"@en	
 <http://purl.org/ontology/bibo/LegalCaseDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"Legal Case Document"@en	
-<http://purl.org/ontology/bibo/DocumentPart>	<http://www.w3.org/2000/01/rdf-schema#label>	"document part"@en	
 <http://purl.org/ontology/bibo/Film>	<http://www.w3.org/2000/01/rdf-schema#label>	"Film"@en	
+<http://purl.org/ontology/bibo/DocumentPart>	<http://www.w3.org/2000/01/rdf-schema#label>	"document part"@en	
 <http://purl.org/ontology/bibo/Proceedings>	<http://www.w3.org/2000/01/rdf-schema#label>	"Proceedings"@en	
 <http://purl.org/ontology/bibo/Periodical>	<http://www.w3.org/2000/01/rdf-schema#label>	"Periodical"@en	
 <http://purl.org/ontology/bibo/Website>	<http://www.w3.org/2000/01/rdf-schema#label>	"Website"@en	
@@ -57,8 +57,8 @@
 <http://purl.org/ontology/bibo/Webpage>	<http://www.w3.org/2000/01/rdf-schema#label>	"Webpage"@en	
 <http://purl.org/ontology/bibo/Manual>	<http://www.w3.org/2000/01/rdf-schema#label>	"Manual"@en	
 <http://purl.org/ontology/bibo/Note>	<http://www.w3.org/2000/01/rdf-schema#label>	"Note"@en	
-<http://purl.org/ontology/bibo/AudioVisualDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"audio-visual document"@en	
 <http://purl.org/ontology/bibo/Image>	<http://www.w3.org/2000/01/rdf-schema#label>	"Image"@en	
+<http://purl.org/ontology/bibo/AudioVisualDocument>	<http://www.w3.org/2000/01/rdf-schema#label>	"audio-visual document"@en	
 <http://purl.org/ontology/bibo/Thesis>	<http://www.w3.org/2000/01/rdf-schema#label>	"Thesis"@en	
 <http://purl.org/ontology/bibo/Letter>	<http://www.w3.org/2000/01/rdf-schema#label>	"Letter"@en	
 <http://purl.org/ontology/bibo/EditedBook>	<http://www.w3.org/2000/01/rdf-schema#label>	"Edited Book"@en	
@@ -77,8 +77,8 @@
 <http://purl.obolibrary.org/obo/BFO_0000002>	<http://www.w3.org/2000/01/rdf-schema#label>	"continuant"@en	
 <http://purl.obolibrary.org/obo/BFO_0000003>	<http://www.w3.org/2000/01/rdf-schema#label>	"occurrent"@en	
 <http://purl.obolibrary.org/obo/GO_0016301>	<http://www.w3.org/2000/01/rdf-schema#label>	"kinase activity"	
-<http://purl.obolibrary.org/obo/BFO_0000141>	<http://www.w3.org/2000/01/rdf-schema#label>	"immaterial entity"@en	
 <http://purl.obolibrary.org/obo/IAO_0000078>	<http://www.w3.org/2000/01/rdf-schema#label>	"curation status specification"@en	
+<http://purl.obolibrary.org/obo/BFO_0000141>	<http://www.w3.org/2000/01/rdf-schema#label>	"immaterial entity"@en	
 <http://purl.obolibrary.org/obo/BFO_0000034>	<http://www.w3.org/2000/01/rdf-schema#label>	"function"@en	
 <http://purl.obolibrary.org/obo/BFO_0000006>	<http://www.w3.org/2000/01/rdf-schema#label>	"spatial region"@en	
 <http://purl.obolibrary.org/obo/BFO_0000016>	<http://www.w3.org/2000/01/rdf-schema#label>	"disposition"@en	

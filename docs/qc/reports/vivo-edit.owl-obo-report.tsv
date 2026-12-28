@@ -1,0 +1,8 @@
+Level	Rule Name	Subject	Property	Value
+WARN	annotation_whitespace	http://purl.obolibrary.org/obo/vivo.owl	description	"The VIVO ontology represents researchers, their activities, research outputs, expertise, organizations, and scholarly relationships.
+"
+WARN	missing_definition	root node	IAO:0000115	
+WARN	missing_definition	description	IAO:0000115	
+WARN	missing_definition	license	IAO:0000115	
+WARN	missing_definition	title	IAO:0000115	
+INFO	missing_superclass	root node	rdfs:subClassOf	

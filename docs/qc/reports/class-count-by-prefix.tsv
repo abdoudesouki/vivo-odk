@@ -1,7 +1,12 @@
 ?prefix	?numberOfClasses
-"IAO"	1
-"VIVO"	1
 "BFO"	13
 "GO"	3
+"IAO"	1
 "PATO"	1
-""	87
+"VIVO"	1
+"bibo"	56
+"foaf"	7
+"other"	21
+"owl"	1
+"rdfs"	1
+"skos"	1

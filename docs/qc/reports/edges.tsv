@@ -49,8 +49,8 @@
 <http://purl.org/ontology/bibo/Specification>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Document>
 <http://purl.org/ontology/bibo/Series>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Collection>
 <http://purl.org/ontology/bibo/ReferenceSource>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Document>
-<http://purl.org/ontology/bibo/CollectedDocument>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Document>
 <http://purl.org/ontology/bibo/Patent>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Document>
+<http://purl.org/ontology/bibo/CollectedDocument>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Document>
 <http://purl.org/ontology/bibo/Chapter>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/BookSection>
 <http://purl.org/ontology/bibo/Manuscript>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/Document>
 <http://purl.org/ontology/bibo/LegalDecision>	<http://www.w3.org/2000/01/rdf-schema#subClassOf>	<http://purl.org/ontology/bibo/LegalCaseDocument>

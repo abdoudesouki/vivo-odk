@@ -72,7 +72,18 @@ edge_headers, edge_rows = read_tsv("edges.tsv")
 synonym_headers, synonym_rows = read_tsv("synonyms.tsv")
 obsolete_headers, obsolete_rows = read_tsv("obsoletes.tsv")
 xref_headers, xref_rows = read_tsv("xrefs.tsv")
+# Read ROBOT ontology quality report
+robot_report_path = next(
+    REPORT_DIR.glob("*-obo-report.tsv"),
+    None
+)
 
+if robot_report_path:
+    robot_headers, robot_rows = read_tsv(robot_report_path.name)
+    robot_report_name = robot_report_path.name
+else:
+    robot_headers, robot_rows = [], []
+    robot_report_name = None
 # Calculate statistics
 def_count = sum(
     1 for row in basic_rows
@@ -85,7 +96,17 @@ xref_count = sum(
 )
 
 class_count = len(basic_rows)
+# ROBOT severity statistics
+def get_severity(level):
+    return sum(
+        1 for row in robot_rows
+        if str(row.get("Level", "")).strip().upper() == level
+    )
 
+error_count = get_severity("ERROR")
+warning_count = get_severity("WARN")
+info_count = get_severity("INFO")
+robot_total = len(robot_rows)
 generated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 # Copy raw reports
@@ -214,6 +235,25 @@ footer {{
   <div class="card">Ontology relationships<strong>{len(edge_rows)}</strong></div>
   <div class="card">Synonym rows<strong>{len(synonym_rows)}</strong></div>
   <div class="card">Obsolete rows<strong>{len(obsolete_rows)}</strong></div>
+  <div class="card">
+    ROBOT Errors
+    <strong>{error_count}</strong>
+</div>
+
+<div class="card">
+    ROBOT Warnings
+    <strong>{warning_count}</strong>
+</div>
+
+<div class="card">
+    ROBOT Information
+    <strong>{info_count}</strong>
+</div>
+
+<div class="card">
+    Total ROBOT Findings
+    <strong>{robot_total}</strong>
+</div>
 </div>
 
 <h2>SPARQL reports</h2>
@@ -223,7 +263,10 @@ footer {{
 {display_table("synonyms.tsv", "Synonyms", 100)}
 {display_table("obsoletes.tsv", "Obsolete entities")}
 {display_table("xrefs.tsv", "Cross-references")}
-
+{display_table(robot_report_name, "ROBOT Ontology Quality Report", 200)
+ if robot_report_name else
+ "<section><h3>ROBOT Ontology Quality Report</h3>"
+ "<p>ROBOT report not available.</p></section>"}
 {validation_html}
 
 </main>
