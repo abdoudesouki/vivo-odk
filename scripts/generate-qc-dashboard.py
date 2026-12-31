@@ -237,6 +237,19 @@ footer {{
 .error-card strong {{
     color: #dc3545;
 }}
+.card-link {{
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}}
+
+html {{
+    scroll-behavior: smooth;
+}}
+
+[id] {{
+    scroll-margin-top: 25px;
+}}
 </style>
 </head>
 <body>
@@ -255,10 +268,12 @@ footer {{
   <div class="card">Ontology relationships<strong>{len(edge_rows)}</strong></div>
   <div class="card">Synonym rows<strong>{len(synonym_rows)}</strong></div>
   <div class="card">Obsolete rows<strong>{len(obsolete_rows)}</strong></div>
-  <div class="card error-card">
-    ROBOT Errors
-    <strong>{error_count}</strong>
-</div>
+  <a href="#robot-report" class="card-link">
+    <div class="card error-card">
+        ROBOT Errors
+        <strong>{error_count}</strong>
+    </div>
+</a>
 
 <div class="card">
     ROBOT Warnings
@@ -275,18 +290,32 @@ footer {{
     <strong>{robot_total}</strong>
 </div>
 </div>
-
 <h2>SPARQL reports</h2>
+
+<div id="class-count"></div>
 {display_table("class-count-by-prefix.tsv", "Class count by prefix")}
+
+<div id="basic-report"></div>
 {display_table("basic-report.tsv", "Basic ontology report")}
+
+<div id="edges-report"></div>
 {display_table("edges.tsv", "Ontology relationships", 100)}
+
+<div id="synonyms-report"></div>
 {display_table("synonyms.tsv", "Synonyms", 100)}
+
+<div id="obsoletes-report"></div>
 {display_table("obsoletes.tsv", "Obsolete entities")}
+
+<div id="xrefs-report"></div>
 {display_table("xrefs.tsv", "Cross-references")}
+
+<div id="robot-report"></div>
 {display_table(robot_report_name, "ROBOT Ontology Quality Report", 200)
  if robot_report_name else
  "<section><h3>ROBOT Ontology Quality Report</h3>"
  "<p>ROBOT report not available.</p></section>"}
+ 
 {validation_html}
 
 </main>
