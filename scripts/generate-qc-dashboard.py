@@ -234,7 +234,7 @@ footer {{
     padding: 25px;
     color: #666;
 }}
-.error-card .metric {{
+.error-card strong {{
     color: #dc3545;
 }}
 </style>
