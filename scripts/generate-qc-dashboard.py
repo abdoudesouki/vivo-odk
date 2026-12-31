@@ -234,6 +234,9 @@ footer {{
     padding: 25px;
     color: #666;
 }}
+.error-card .metric {{
+    color: #dc3545;
+}}
 </style>
 </head>
 <body>
@@ -252,7 +255,7 @@ footer {{
   <div class="card">Ontology relationships<strong>{len(edge_rows)}</strong></div>
   <div class="card">Synonym rows<strong>{len(synonym_rows)}</strong></div>
   <div class="card">Obsolete rows<strong>{len(obsolete_rows)}</strong></div>
-  <div class="card">
+  <div class="card error-card">
     ROBOT Errors
     <strong>{error_count}</strong>
 </div>
