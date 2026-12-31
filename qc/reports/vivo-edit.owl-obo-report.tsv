@@ -1,0 +1,708 @@
+Level	Rule Name	Subject	Property	Value
+ERROR	duplicate_definition	broader concept	IAO:0000115	Public description modified from the information on this page: http://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20050510/#sechierarchy .
+ERROR	duplicate_definition	narrower concept	IAO:0000115	Public description modified from the information on this page: http://www.w3.org/TR/2005/WD-swbp-skos-core-guide-20050510/#sechierarchy .
+ERROR	duplicate_definition	has specified output	IAO:0000115	A relation between a planned process and a continuant participating in that process. The presence of the continuant at the end of the process is explicitly specified in the objective specification which the process realizes the concretization of.@en
+ERROR	duplicate_definition	is specified output of	IAO:0000115	A relation between a planned process and a continuant participating in that process. The presence of the continuant at the end of the process is explicitly specified in the objective specification which the process realizes the concretization of.@en
+ERROR	duplicate_definition	Geographic Location	IAO:0000115	A location having coordinates in geographic space.
+ERROR	duplicate_definition	Geographic Region	IAO:0000115	A location having coordinates in geographic space.
+ERROR	duplicate_label	Video	rdfs:label	Video@en
+ERROR	duplicate_label	Video	rdfs:label	Video@en
+ERROR	duplicate_label	URL	rdfs:label	URL@en
+ERROR	duplicate_label	URL	rdfs:label	URL@en
+ERROR	duplicate_label	Telephone	rdfs:label	Telephone@en
+ERROR	duplicate_label	Telephone	rdfs:label	Telephone@en
+ERROR	duplicate_label	supported by	rdfs:label	supported by@en
+ERROR	duplicate_label	supported by	rdfs:label	supported by@en
+ERROR	duplicate_label	Other	rdfs:label	Other@en
+ERROR	duplicate_label	Other	rdfs:label	Other@en
+ERROR	duplicate_label	Organization	rdfs:label	Organization@en
+ERROR	duplicate_label	Organization	rdfs:label	Organization@en
+ERROR	duplicate_label	Organization	rdfs:label	Organization@en
+ERROR	duplicate_label	Note	rdfs:label	Note@en
+ERROR	duplicate_label	Note	rdfs:label	Note@en
+ERROR	duplicate_label	Location	rdfs:label	Location@en
+ERROR	duplicate_label	Location	rdfs:label	Location@en
+ERROR	duplicate_label	identifier	rdfs:label	identifier@en
+ERROR	duplicate_label	identifier	rdfs:label	identifier@en
+ERROR	duplicate_label	has language	rdfs:label	has language@en
+ERROR	duplicate_label	has language	rdfs:label	has language@en
+ERROR	duplicate_label	has formatted name	rdfs:label	has formatted name@en
+ERROR	duplicate_label	has formatted name	rdfs:label	has formatted name@en
+ERROR	duplicate_label	Group	rdfs:label	Group@en
+ERROR	duplicate_label	Group	rdfs:label	Group@en
+ERROR	duplicate_label	Group	rdfs:label	Group@en
+ERROR	duplicate_label	Database	rdfs:label	Database@en
+ERROR	duplicate_label	Database	rdfs:label	Database@en
+ERROR	duplicate_label	contributor	rdfs:label	contributor@en
+ERROR	duplicate_label	contributor	rdfs:label	contributor@en
+ERROR	duplicate_label	Contact	rdfs:label	Contact@en
+ERROR	duplicate_label	Contact	rdfs:label	Contact@en
+ERROR	duplicate_label	Code	rdfs:label	Code@en
+ERROR	duplicate_label	Code	rdfs:label	Code@en
+ERROR	duplicate_label	Agent	rdfs:label	Agent@en
+ERROR	duplicate_label	Agent	rdfs:label	Agent@en
+ERROR	missing_label	http://aims.fao.org/aos/geopolitical.owl#HDI	rdfs:label	
+ERROR	missing_label	http://vivoweb.org/ontology/core#facilityFor	rdfs:label	
+ERROR	missing_label	oboInOwl:DbXref	rdfs:label	
+ERROR	missing_label	oboInOwl:Definition	rdfs:label	
+ERROR	missing_label	oboInOwl:Synonym	rdfs:label	
+ERROR	missing_label	oboInOwl:SynonymType	rdfs:label	
+ERROR	missing_ontology_title	http://vivoweb.org/ontology/core	dc:title	
+ERROR	multiple_definitions	Service Provider Role	IAO:0000115	A role inhering in a person or organization that is realized when the bearer participates in providing a service to meet the need of another person or thing.
+ERROR	multiple_definitions	Service Provider Role	IAO:0000115	An role of an individual within his or her profession or institution; use outreach provider role for community service or other activities outside the profession.
+ERROR	multiple_definitions	Research Opportunity	IAO:0000115	A planned process carried out by a person or organization with the objective of performing research.
+ERROR	multiple_definitions	Research Opportunity	IAO:0000115	An offering through an ongoing program or single request of research support: internships, positions, financial awards or other forms of tangible or intangible support
+ERROR	multiple_definitions	Information Content Entity	IAO:0000115	The most general classification of an information resource
+ERROR	multiple_definitions	Information Content Entity	IAO:0000115	an information content entity is an entity that is generically dependent on some artifact and stands in relation of aboutness to some entity@en
+ERROR	multiple_definitions	Document	IAO:0000115	A bounded physical representation of a body of information designed with the capacity (and usually intent) to communicate
+ERROR	multiple_definitions	Document	IAO:0000115	A collection of information content entities intended to be understood together as a whole@en
+ERROR	multiple_definitions	Comment	IAO:0000115	A verbal or written remark concerning some entity. In written form, a comment is often appended to that entity and termed an annotation. Within computer programs or ontologies, comments are added to enhance human understanding, and are usually prefaced by
+ERROR	multiple_definitions	Comment	IAO:0000115	"A verbal or written remark concerning some entity. In written form, a comment is often appended to that entity and termed an annotation. Within computer programs or ontologies, comments are added to enhance human understanding, and are usually prefaced by a special syntactic symbol that ensures they are ignored during execution of the program.
+
+has super-classes"
+ERROR	multiple_definitions	Association	IAO:0000115	A formal organization of people or groups of people around a subject or practice.
+ERROR	multiple_definitions	Association	IAO:0000115	A group of persons or organizations organized for a common purpose.
+ERROR	multiple_definitions	Center	IAO:0000115	A place where a particular activity or service is concentrated.
+ERROR	multiple_definitions	Center	IAO:0000115	An organization where a specified activity is concentrated.
+ERROR	multiple_definitions	Clinical Organization	IAO:0000115	Any organization that offers significant health services or routinely provides medical care to patients.
+ERROR	multiple_definitions	Clinical Organization	IAO:0000115	Any organization with a significant clinical function as a matter of course and not just through occasional clinical roles
+ERROR	multiple_definitions	College	IAO:0000115	A primary academic unit within a University or a free-standing higher education organization without graduate degree programs
+ERROR	multiple_definitions	College	IAO:0000115	A primary academic unit within a University or a free-standing higher education organization without graduate degree programs.
+ERROR	multiple_definitions	Committee	IAO:0000115	A group of people organized for a specific purpose (e.g., a reporting or advisory role), often with a charge and for a specific duration
+ERROR	multiple_definitions	Committee	IAO:0000115	A group of people organized for a specific purpose, whose members are often selected from a larger group to serve for designated periods of time.
+ERROR	multiple_definitions	Company	IAO:0000115	A legally-recognized business organization
+ERROR	multiple_definitions	Company	IAO:0000115	A legally-recognized business organization.
+ERROR	multiple_definitions	Extension Unit	IAO:0000115	A unit devoted primarily to extension activities, whether for outreach or research
+ERROR	multiple_definitions	Extension Unit	IAO:0000115	A unit devoted primarily to extension activities, whether for outreach or research.
+ERROR	multiple_definitions	Funding Organization	IAO:0000115	A defined class of organizations that fund Grants
+ERROR	multiple_definitions	Funding Organization	IAO:0000115	An organization that provides financial support to individuals or organizations to carry out specified activities.
+ERROR	multiple_definitions	Institute	IAO:0000115	An Institute normally has a research focus but may also fulfill instructional or outreach roles
+ERROR	multiple_definitions	Institute	IAO:0000115	An organization founded to pursue or promote certain research, educational or public policy interests or activities.
+ERROR	multiple_definitions	Laboratory	IAO:0000115	An organization unit that facilitates or conduits observation, testing, experimentation, or research in a field of study or practice.
+ERROR	multiple_definitions	Laboratory	IAO:0000115	An organizational unit (as opposed to the physical facility) that performs research, provides services, or processes materials
+ERROR	multiple_definitions	Team	IAO:0000115	A group of people working together.
+ERROR	multiple_definitions	Team	IAO:0000115	An informal organization brought together for the purposes of a project or event
+ERROR	multiple_definitions	Phase 0 Clinical Trial	IAO:0000115	Phase 0 Clinical Trial
+ERROR	multiple_definitions	Phase 0 Clinical Trial	IAO:0000115	Phase 0 is a recent designation for exploratory, first-in-human trials  conducted in accordance with the United States Food and Drug Administration's (FDA) 2006 Guidance on Exploratory Investigational New Drug (IND) Studies.  Phase 0 trials are also known as human microdosing  studies and are designed to speed up the development of promising drugs or imaging agents by establishing very early on whether the drug or agent behaves in human subjects as was expected from preclinical studies.
+ERROR	multiple_definitions	Phase 1 Clinical Trial	IAO:0000115	In Phase I trials, researchers test an experimental drug or treatment in a small group of people (20-80) for the first time to evaluate its safety, determine a safe dosage range, and identify side effects
+ERROR	multiple_definitions	Phase 1 Clinical Trial	IAO:0000115	Phase 1 Clinical Trial
+ERROR	multiple_definitions	Phase 2 Clinical Trial	IAO:0000115	In Phase 2 trials, an experimental study drug or treatment is given to a larger group of people (100-300) to see if it is effective and to further evaluate its safety.
+ERROR	multiple_definitions	Phase 2 Clinical Trial	IAO:0000115	Phase 2 Clinical Trial
+ERROR	multiple_definitions	Phase 3 Clinical Trial	IAO:0000115	"In Phase 3 trials, an experimental study drug or treatment is given to large groups of people (1,000-3,000) to confirm its effectiveness, monitor side effects, compare it to commonly used treatments, and collect information that will allow the experimental drug or treatment to be used safely.
+"
+ERROR	multiple_definitions	Phase 3 Clinical Trial	IAO:0000115	Phase 3 Clinical Trial
+ERROR	multiple_definitions	Phase 4 Clinical Trial	IAO:0000115	In Phase 4 trials, post marketing studies delineate additional information including the drug's or treatment's risks, benefits, and optimal use.
+ERROR	multiple_definitions	Phase 4 Clinical Trial	IAO:0000115	Phase 4 Clinical Trial
+ERROR	multiple_definitions	Agent	IAO:0000115	Agents are things that do stuff
+ERROR	multiple_definitions	Agent	IAO:0000115	Things that do stuff.
+ERROR	multiple_definitions	Group	IAO:0000115	 A collection of individual agents (and may itself play the role of a Agent, ie. something that can perform actions). 
+ERROR	multiple_definitions	Group	IAO:0000115	A collection of individual agents.
+ERROR	multiple_definitions	Organization	IAO:0000115	A generic class encompassing several types of organizations.
+ERROR	multiple_definitions	Organization	IAO:0000115	A kind of Agent corresponding to social instititutions such as companies, societies etc.
+ERROR	multiple_definitions	Person	IAO:0000115	An instance of a human being (Homo sapiens)
+ERROR	multiple_definitions	Person	IAO:0000115	The most general classification of a person
+WARN	annotation_whitespace	http://aims.fao.org/aos/geopolitical.owl#HDI	dc:description	 composite index measuring average achievement in three basic dimensions of human development-a long and healthy life, knowledge and a decent standard of living. Source: Calculated based on data from UNDESA (2009d), Barro and Lee (2010), UNESCO Institute for Statistics (2010b), World Bank (2010b) and IMF(2010a) . http://hdrstats.undp.org/en/indicators/49806.html
+WARN	annotation_whitespace	http://aims.fao.org/aos/geopolitical.owl#HDI	dc:description	 composite index measuring average achievement in three basic dimensions of human development—a long and healthy life, knowledge and a decent standard of living. Source: Calculated based on data from UNDESA (2009d), Barro and Lee (2010), UNESCO Institute for Statistics (2010b), World Bank (2010b) and IMF(2010a) . http://hdrstats.undp.org/en/indicators/49806.html
+WARN	annotation_whitespace	agricultural area	dc:description	"Agricultural area, this category is the sum of areas under a) arable land - land under temporary agricultural crops (multiple-cropped areas are counted only once), temporary meadows for mowing or pasture, land under market and kitchen gardens and land temporarily fallow (less than five years). The abandoned land resulting from shifting cultivation is not included in this category. Data for “Arable land” are not meant to indicate the amount of land that is potentially cultivable; (b) permanent crops - land cultivated with long-term crops which do not have to be replanted for several years (such as cocoa and coffee); land under trees and shrubs producing flowers, such as roses and jasmine; and nurseries (except those for forest trees, which should be classified under \""forest\""); and (c) permanent meadows and pastures - land used permanently (five years or more) to grow herbaceous forage crops, either cultivated or growing wild (wild prairie or grazing land). Data are expressed in 1000 hectares. http://faostat.fao.org/site/375/default.aspx "
+WARN	annotation_whitespace	countryArea	dc:description	Country area, area of the country including area under inland water bodies, but excluding offshore territorial waters. Possible variations in the data may be due to updating and revisions of the country data and not necessarily to any change of area. Data are expressed in 1000 hectares. http://faostat.fao.org/site/375/default.aspx 
+WARN	annotation_whitespace	land area	dc:description	Land area is the total area of the country excluding area under inland water bodies. Possible variations in the data may be due to updating and revisions of the country data and not necessarily to any change of area. Data are expressed in 1 000 hectares. http://faostat.fao.org/site/375/default.aspx 
+WARN	annotation_whitespace	valid since	rdfs:comment	The value of the datatype property *validSince* associated to a particular area (territory or group) indicates the area's  first year of validity.  The geopolitical ontology traces back historic changes only until 1985, therefore, if an area has a validSince = 1985, this indicates that the area is/was valid since 1985 or before.       
+WARN	annotation_whitespace	valid until	rdfs:comment	"The value of the datatype property *validUntil* associated to a particular area (territory or group) indicates the area's last year of validity. In case the area is currently valid, this value is set by default to 9999.
+      "
+WARN	annotation_whitespace	is template	IAO:0000115	The document can be used as a template for the creation of other documents. 
+WARN	annotation_whitespace	user-defined tag	IAO:0000115	A free text field for recording topics which relate to the resource. 
+WARN	annotation_whitespace	Realizable Entity	IAO:0000602	(forall (x t) (if (RealizableEntity x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (bearerOfAt y x t))))) // axiom label in BFO2 CLIF: [060-002] 
+WARN	annotation_whitespace	Realizable Entity	IAO:0000602	(forall (x) (if (RealizableEntity x) (and (SpecificallyDependentContinuant x) (exists (y) (and (IndependentContinuant y) (not (SpatialRegion y)) (inheresIn x y)))))) // axiom label in BFO2 CLIF: [058-002] 
+WARN	annotation_whitespace	realized in	IAO:0000602	(forall (x y z t) (if (and (RealizableEntity x) (Process y) (realizesAt y x t) (bearerOfAt z x t)) (hasParticipantAt y z t))) // axiom label in BFO2 CLIF: [106-002] 
+WARN	annotation_whitespace	realizes	IAO:0000602	(forall (x y t) (if (realizesAt x y t) (and (Process x) (or (Disposition y) (Role y)) (exists (z) (and (MaterialEntity z) (hasParticipantAt x z t) (bearerOfAt z y t)))))) // axiom label in BFO2 CLIF: [059-003] 
+WARN	annotation_whitespace	has expertise in technique	IAO:0000115	Technique in which the person is proficient. 
+WARN	annotation_whitespace	has geographic restriction	IAO:0000115	Any service limitation tied to geographically-defined areas such as metro areas, counties, states, or regions. 
+WARN	annotation_whitespace	Training Service	IAO:0000115	A service offering that describes a service in which the provider offers educational materials or events, such as courses, workshops or graduate programs, to the service consumer 
+WARN	annotation_whitespace	US Resident Role	IAO:0000115	A role that inheres in a person who maintains residency in the United states. 
+WARN	annotation_whitespace	Non-Permanent Resident Role	IAO:0000115	A non-US citizen role that inheres in an individual who is residing in a country, but is neither a citizen nor a permanent resident. 
+WARN	annotation_whitespace	Book Section	IAO:0000112	Short Definition from the bibo ontology 
+WARN	annotation_whitespace	Document Part	IAO:0000112	Short Definition from the bibo ontology 
+WARN	annotation_whitespace	Image	IAO:0000112	"
+"
+WARN	annotation_whitespace	Magazine	IAO:0000112	Abstracts and bibliographies are usually not included in magazines. 
+WARN	annotation_whitespace	Webpage	IAO:0000115	One section of a website that appears at a unique address within the parent site's address or URL on the World Wide Web 
+WARN	annotation_whitespace	coden	IAO:0000112	"CODEN became particularly common in the scientific community as a citation system for periodicals cited in technical- as well in chemistry-related publications and as a search tool in many bibliographic catalogues.
+Definition and description came from Wikipedia here: http://en.wikipedia.org/wiki/CODEN "
+WARN	annotation_whitespace	Academic Degree	IAO:0000116	"The ObjectProperty relates is used to associate an AcademicDegree with an AwardedDegree.  A preferred
+        approach would be to recognize the AwardedDegree as an information artifact which is the output of an AcademicDegree process.
+        This would eliminate the use of relates and relatedBy in the
+        representation of Academic Degrees and Awarded Degrees, provide correct subsumption, and avoid the use of vivo:Relationship. Further, we could
+        rename AwardedDegree AcademicDegree (!) and rename AcademicDegree to AcademicDegreeProcess and eliminate the need for
+        the EducationalProcess currently in the model.
+        @en"
+WARN	annotation_whitespace	Award or Honor	IAO:0000116	"The ObjectProperty relates is used to associate an Award with an AwardReceipt.  A preferred
+        approach would be to recognize the AwardReceipt as an information artifact which is the output of the Award process.
+        The award receipt is about the recipient of the award.  This would eliminate the use of relates and relatedBy in the
+        representation of Awards and AwardReceipts, provide correct subsumption, and avoid the use of vivo:Relationship.  We
+        could then rename AwardReceipt to Award (!) and Award to AwardProcess to reflect their natures (this is why ontologies use numbered 
+        class names -- to avoid renaming)
+        @en"
+WARN	annotation_whitespace	Award or Honor Receipt	IAO:0000115	The bestowal of an award, honor, or distinction to a person or person's at a particular time.  
+WARN	annotation_whitespace	Blog	IAO:0000112	Blog is short for weblog. 
+WARN	annotation_whitespace	Case Study	IAO:0000112	A form of qualitative descriptive research that is used to study individuals, a small group of participants, or a group as a whole. Medical usage (from MeSH): clinical presentations that may be followed by evaluative studies that eventually lead to a diagnosis. 
+WARN	annotation_whitespace	Catalog	IAO:0000112	Short Definition is the Medical Subject Heading (MeSH) definition 
+WARN	annotation_whitespace	Credential	IAO:0000116	"The ObjectProperty relates is used to associate a Credential with an IssuedCredential.  A preferred
+        approach would be to recognize the IssuedCredential as an information artifact which is the output of the Credential process.
+        The IssuedCredential is about the recipient of the issued credential.  This would eliminate the use of relates and relatedBy in the
+        representation of Credentials and IssuedCredentials, provide correct subsumption, and avoid the use of vivo:Relationship.  We could
+        then rename IssuedCredential to Credential (!) and Credential to CredentialingProcess which would reflect their true nature.  Other
+        ontologies used numbered class names to avoid the need to rename in such cases.
+        @en"
+WARN	annotation_whitespace	Equipment	IAO:0000115	A physical object provided for specific purpose, task or occupation. 
+WARN	annotation_whitespace	Medical Residency	IAO:0000115	Residency is a stage of graduate medical training. 
+WARN	annotation_whitespace	Project	IAO:0000112	"An endeavor, frequently collaborative, that occurs over a finite period of time and is intended to achieve a particular aim.
+"
+WARN	annotation_whitespace	assigned by	IAO:0000115	Relates a Relationship (as a predicate or n-ary relation over one or more Thing) to an Agent that defined or instantiated the predicate instance. @en
+WARN	annotation_whitespace	distributes funding from	http://vitro.mannlib.cornell.edu/ns/vitro/0.7#descriptionAnnot	For example, National Science Foundation providesFundingThrough Graduate Research Fellowship Program; National Institutes of Health providesFundingThrough National Center for Research Resources. 
+WARN	annotation_whitespace	International Classification (ICL) code	IAO:0000112	"The International classification(s) to which the published application has been assigned.
+"
+WARN	annotation_whitespace	local award ID	IAO:0000112	core:localAwardId has a domain of core:Grant, and should be public since that's its public identifier for local use by OSP, accounting, department admins, and the PI 
+WARN	annotation_whitespace	PubMed Central ID	IAO:0000112	   A PMCID is a unique PubMed Central reference number, which is assigned to each full-text record made available A PMCID is a unique PubMed Central reference number, which is assigned to each full-text record made available in PubMed Central. The PMCID is issued shortly after the PI or author approves the PubMed Central formatted web version of the submission. 
+WARN	annotation_whitespace	provides funding through	IAO:0000112	For example, National Science Foundation providesFundingThrough Graduate Research Fellowship Program; National Institutes of Health providesFundingThrough National Center for Research Resources. 
+WARN	annotation_whitespace	sponsor award ID	IAO:0000112	"Has a domain of Grant. There is not a strong reason have this be publically visible, since most users would care more about the name of the sponsoring agency than its identifier, but it does no harm to be public.
+
+
+See also core:localAwardId.
+"
+WARN	annotation_whitespace	Phase 3 Clinical Trial	IAO:0000115	"In Phase 3 trials, an experimental study drug or treatment is given to large groups of people (1,000-3,000) to confirm its effectiveness, monitor side effects, compare it to commonly used treatments, and collect information that will allow the experimental drug or treatment to be used safely.
+"
+WARN	annotation_whitespace	Institutional Review Board (IRB) number	IAO:0000115	Every clinical trial in the United States must be approved and monitored by an Institutional Review Board (IRB). An IRB is an independent committee of physicians, statisticians, community advocates and others whose objective is to ensure that a clinical trial is ethical and the rights of study participants are protected. 
+WARN	annotation_whitespace	National Clinical Trials (NCT) number	IAO:0000115	ClinicalTrials.gov is an ICMJE-acceptable public registry, offering up-to-date information for locating clinical trials for a wide range of diseases and conditions. The U.S. National Institutes of Health (NIH), through its National Library of Medicine (NLM), developed this site in collaboration with the Food and Drug Administration (FDA), as a result of the FDA Modernization Act, which was passed into law in November 1997.   This property should be publically visible since it is one of the principal identifiers in a national registry of clinical trials 
+WARN	annotation_whitespace	URL	rdfs:comment	To specify a uniform resource locator associated with the object to which the vCard refers.  Examples for individuals include personal web sites, blogs, and social networking site  identifiers. 
+WARN	annotation_whitespace	Group	IAO:0000115	 A collection of individual agents (and may itself play the role of a Agent, ie. something that can perform actions). 
+WARN	duplicate_exact_synonym	Agent	IAO:0000118	
+WARN	duplicate_exact_synonym	Organization	IAO:0000118	
+WARN	duplicate_exact_synonym	Person	IAO:0000118	
+WARN	equivalent_class_axiom_no_genus	Funding Organization	assigns	Grant
+WARN	equivalent_pair	Self Governing	owl:equivalentClass	Country
+WARN	missing_definition	GDP	IAO:0000115	
+WARN	missing_definition	GDP notes	IAO:0000115	
+WARN	missing_definition	GDP total in current prices	IAO:0000115	
+WARN	missing_definition	GDP unit	IAO:0000115	
+WARN	missing_definition	GDPYear	IAO:0000115	
+WARN	missing_definition	http://aims.fao.org/aos/geopolitical.owl#HDI	IAO:0000115	
+WARN	missing_definition	agricultural area	IAO:0000115	
+WARN	missing_definition	agricultural area notes	IAO:0000115	
+WARN	missing_definition	agriculturalAreaTotal	IAO:0000115	
+WARN	missing_definition	agricultural area unit	IAO:0000115	
+WARN	missing_definition	agriculturalAreaYear	IAO:0000115	
+WARN	missing_definition	Area	IAO:0000115	
+WARN	missing_definition	codeAGROVOC	IAO:0000115	
+WARN	missing_definition	codeCurrency	IAO:0000115	
+WARN	missing_definition	codeDBPediaID	IAO:0000115	
+WARN	missing_definition	codeFAOSTAT	IAO:0000115	
+WARN	missing_definition	codeFAOTERM	IAO:0000115	
+WARN	missing_definition	codeGAUL	IAO:0000115	
+WARN	missing_definition	codeISO2	IAO:0000115	
+WARN	missing_definition	codeISO3	IAO:0000115	
+WARN	missing_definition	codeUN	IAO:0000115	
+WARN	missing_definition	codeUNDP	IAO:0000115	
+WARN	missing_definition	countryArea	IAO:0000115	
+WARN	missing_definition	country area notes	IAO:0000115	
+WARN	missing_definition	total country area	IAO:0000115	
+WARN	missing_definition	country area unit	IAO:0000115	
+WARN	missing_definition	countryAreaYear	IAO:0000115	
+WARN	missing_definition	Disputed	IAO:0000115	
+WARN	missing_definition	Economic Region	IAO:0000115	
+WARN	missing_definition	Transnational Region	IAO:0000115	
+WARN	missing_definition	Group	IAO:0000115	
+WARN	missing_definition	has border with	IAO:0000115	
+WARN	missing_definition	has code	IAO:0000115	
+WARN	missing_definition	has coordinate	IAO:0000115	
+WARN	missing_definition	has currency	IAO:0000115	
+WARN	missing_definition	has list name	IAO:0000115	
+WARN	missing_definition	has maximum latitude	IAO:0000115	
+WARN	missing_definition	has maximum longitude	IAO:0000115	
+WARN	missing_definition	has member country or territory	IAO:0000115	
+WARN	missing_definition	has minimum latitude	IAO:0000115	
+WARN	missing_definition	has minimum longitude	IAO:0000115	
+WARN	missing_definition	has nationality	IAO:0000115	
+WARN	missing_definition	has official name	IAO:0000115	
+WARN	missing_definition	has short name	IAO:0000115	
+WARN	missing_definition	has statistics	IAO:0000115	
+WARN	missing_definition	is administered by	IAO:0000115	
+WARN	missing_definition	in geographic grouping	IAO:0000115	
+WARN	missing_definition	is predecessor of	IAO:0000115	
+WARN	missing_definition	is successor of	IAO:0000115	
+WARN	missing_definition	land area	IAO:0000115	
+WARN	missing_definition	land area notes	IAO:0000115	
+WARN	missing_definition	total land area	IAO:0000115	
+WARN	missing_definition	land area unit	IAO:0000115	
+WARN	missing_definition	landAreaYear	IAO:0000115	
+WARN	missing_definition	nameCurrencyAR	IAO:0000115	
+WARN	missing_definition	nameCurrencyEN	IAO:0000115	
+WARN	missing_definition	nameCurrencyES	IAO:0000115	
+WARN	missing_definition	nameCurrencyFR	IAO:0000115	
+WARN	missing_definition	nameCurrencyIT	IAO:0000115	
+WARN	missing_definition	nameCurrencyRU	IAO:0000115	
+WARN	missing_definition	nameCurrencyZH	IAO:0000115	
+WARN	missing_definition	nameListAR	IAO:0000115	
+WARN	missing_definition	nameListEN	IAO:0000115	
+WARN	missing_definition	nameListES	IAO:0000115	
+WARN	missing_definition	nameListFR	IAO:0000115	
+WARN	missing_definition	nameListIT	IAO:0000115	
+WARN	missing_definition	nameListRU	IAO:0000115	
+WARN	missing_definition	nameListZH	IAO:0000115	
+WARN	missing_definition	nameOfficialAR	IAO:0000115	
+WARN	missing_definition	nameOfficialEN	IAO:0000115	
+WARN	missing_definition	nameOfficialES	IAO:0000115	
+WARN	missing_definition	nameOfficialFR	IAO:0000115	
+WARN	missing_definition	nameOfficialIT	IAO:0000115	
+WARN	missing_definition	nameOfficialRU	IAO:0000115	
+WARN	missing_definition	nameOfficialZH	IAO:0000115	
+WARN	missing_definition	nameShortAR	IAO:0000115	
+WARN	missing_definition	nameShortEN	IAO:0000115	
+WARN	missing_definition	nameShortES	IAO:0000115	
+WARN	missing_definition	nameShortFR	IAO:0000115	
+WARN	missing_definition	nameShortIT	IAO:0000115	
+WARN	missing_definition	nameShortRU	IAO:0000115	
+WARN	missing_definition	nameShortZH	IAO:0000115	
+WARN	missing_definition	nationalityAR	IAO:0000115	
+WARN	missing_definition	nationalityEN	IAO:0000115	
+WARN	missing_definition	nationalityES	IAO:0000115	
+WARN	missing_definition	nationalityFR	IAO:0000115	
+WARN	missing_definition	nationalityIT	IAO:0000115	
+WARN	missing_definition	nationalityRU	IAO:0000115	
+WARN	missing_definition	nationalityZH	IAO:0000115	
+WARN	missing_definition	Non Self Governing	IAO:0000115	
+WARN	missing_definition	Organization	IAO:0000115	
+WARN	missing_definition	Other	IAO:0000115	
+WARN	missing_definition	population	IAO:0000115	
+WARN	missing_definition	population notes	IAO:0000115	
+WARN	missing_definition	total population	IAO:0000115	
+WARN	missing_definition	population unit	IAO:0000115	
+WARN	missing_definition	populationYear	IAO:0000115	
+WARN	missing_definition	Self Governing	IAO:0000115	
+WARN	missing_definition	Special Group	IAO:0000115	
+WARN	missing_definition	Territory	IAO:0000115	
+WARN	missing_definition	valid since	IAO:0000115	
+WARN	missing_definition	valid until	IAO:0000115	
+WARN	missing_definition	patient ID	IAO:0000115	
+WARN	missing_definition	health care provider ID	IAO:0000115	
+WARN	missing_definition	Topic Weight Measurement	IAO:0000115	
+WARN	missing_definition	Expertise Measurement	IAO:0000115	
+WARN	missing_definition	Topic Weight Measurement Process	IAO:0000115	
+WARN	missing_definition	Expertise Measurement Process	IAO:0000115	
+WARN	missing_definition	Measurement Label	IAO:0000115	
+WARN	missing_definition	Experience	IAO:0000115	
+WARN	missing_definition	specialty	IAO:0000115	
+WARN	missing_definition	has contact info	IAO:0000115	
+WARN	missing_definition	contact info for	IAO:0000115	
+WARN	missing_definition	FOAF Profile	IAO:0000115	
+WARN	missing_definition	Contact	IAO:0000115	
+WARN	missing_definition	context for	IAO:0000115	
+WARN	missing_definition	has context	IAO:0000115	
+WARN	missing_definition	has contact agent	IAO:0000115	
+WARN	missing_definition	Entity	IAO:0000115	
+WARN	missing_definition	Continuant	IAO:0000115	
+WARN	missing_definition	Occurrent	IAO:0000115	
+WARN	missing_definition	Independent Continuant	IAO:0000115	
+WARN	missing_definition	Spatial Region	IAO:0000115	
+WARN	missing_definition	Temporal Region	IAO:0000115	
+WARN	missing_definition	Process	IAO:0000115	
+WARN	missing_definition	Disposition	IAO:0000115	
+WARN	missing_definition	Quality	IAO:0000115	
+WARN	missing_definition	Specifically Dependent Continuant	IAO:0000115	
+WARN	missing_definition	Site	IAO:0000115	
+WARN	missing_definition	Generically Dependent Continuant	IAO:0000115	
+WARN	missing_definition	Function	IAO:0000115	
+WARN	missing_definition	One-Dimensional Temporal Region	IAO:0000115	
+WARN	missing_definition	Material Entity	IAO:0000115	
+WARN	missing_definition	part of	IAO:0000115	
+WARN	missing_definition	has part	IAO:0000115	
+WARN	missing_definition	Immaterial Entity	IAO:0000115	
+WARN	missing_definition	Zero-Dimensional Temporal Region	IAO:0000115	
+WARN	missing_definition	has measurement unit label	IAO:0000115	
+WARN	missing_definition	mentions	IAO:0000115	
+WARN	missing_definition	Rate Measurement Datum	IAO:0000115	
+WARN	missing_definition	inheres in	IAO:0000115	
+WARN	missing_definition	bearer of	IAO:0000115	
+WARN	missing_definition	participates in	IAO:0000115	
+WARN	missing_definition	has participant	IAO:0000115	
+WARN	missing_definition	derives from	IAO:0000115	
+WARN	missing_definition	location of	IAO:0000115	
+WARN	missing_definition	contained in	IAO:0000115	
+WARN	missing_definition	contains	IAO:0000115	
+WARN	missing_definition	located in	IAO:0000115	
+WARN	missing_definition	adjacent to	IAO:0000115	
+WARN	missing_definition	has input	IAO:0000115	
+WARN	missing_definition	has output	IAO:0000115	
+WARN	missing_definition	member of	IAO:0000115	
+WARN	missing_definition	has member	IAO:0000115	
+WARN	missing_definition	output of	IAO:0000115	
+WARN	missing_definition	produced by	IAO:0000115	
+WARN	missing_definition	Rate Unit	IAO:0000115	
+WARN	missing_definition	contributor	IAO:0000115	
+WARN	missing_definition	Periodical	IAO:0000115	
+WARN	missing_definition	abstract	IAO:0000115	
+WARN	missing_definition	affirmed by	IAO:0000115	
+WARN	missing_definition	annotates	IAO:0000115	
+WARN	missing_definition	Amazon Standard Identification Number (ASIN)	IAO:0000115	
+WARN	missing_definition	chapter number	IAO:0000115	
+WARN	missing_definition	cited by	IAO:0000115	
+WARN	missing_definition	cites	IAO:0000115	
+WARN	missing_definition	coden	IAO:0000115	
+WARN	missing_definition	Court	IAO:0000115	
+WARN	missing_definition	related degree	IAO:0000115	
+WARN	missing_definition	director	IAO:0000115	
+WARN	missing_definition	distributor	IAO:0000115	
+WARN	missing_definition	Digital Object Identifier (DOI)	IAO:0000115	
+WARN	missing_definition	EAN International-Uniform Code Council (EAN-UCC) 13	IAO:0000115	
+WARN	missing_definition	edition	IAO:0000115	
+WARN	missing_definition	Electronic International Standard Serial Number (EISSN)	IAO:0000115	
+WARN	missing_definition	Global Trade Item Number (GTIN-14)	IAO:0000115	
+WARN	missing_definition	identifier	IAO:0000115	
+WARN	missing_definition	interviewee	IAO:0000115	
+WARN	missing_definition	interviewer	IAO:0000115	
+WARN	missing_definition	International Standard Book Number (ISBN) 10	IAO:0000115	
+WARN	missing_definition	International Standard Book Number (ISBN) 13	IAO:0000115	
+WARN	missing_definition	International Standard Serial Number (ISSN)	IAO:0000115	
+WARN	missing_definition	issue	IAO:0000115	
+WARN	missing_definition	issuer	IAO:0000115	
+WARN	missing_definition	Library of Congress Control Number (LCCN)	IAO:0000115	
+WARN	missing_definition	locator	IAO:0000115	
+WARN	missing_definition	number of pages	IAO:0000115	
+WARN	missing_definition	number	IAO:0000115	
+WARN	missing_definition	Online Computer Library Center (OCLC) number	IAO:0000115	
+WARN	missing_definition	end page	IAO:0000115	
+WARN	missing_definition	start page	IAO:0000115	
+WARN	missing_definition	performer	IAO:0000115	
+WARN	missing_definition	PubMed ID	IAO:0000115	
+WARN	missing_definition	name prefix	IAO:0000115	
+WARN	missing_definition	presented at event	IAO:0000115	
+WARN	missing_definition	related documents	IAO:0000115	
+WARN	missing_definition	recipient	IAO:0000115	
+WARN	missing_definition	reproduced in	IAO:0000115	
+WARN	missing_definition	reversed by	IAO:0000115	
+WARN	missing_definition	review of	IAO:0000115	
+WARN	missing_definition	section	IAO:0000115	
+WARN	missing_definition	short description	IAO:0000115	
+WARN	missing_definition	Serial Item and Contribution Identifier (SICI)	IAO:0000115	
+WARN	missing_definition	status	IAO:0000115	
+WARN	missing_definition	subsequent legal decision	IAO:0000115	
+WARN	missing_definition	transcript of	IAO:0000115	
+WARN	missing_definition	translation of	IAO:0000115	
+WARN	missing_definition	translator	IAO:0000115	
+WARN	missing_definition	Universal Product Code (UPC)	IAO:0000115	
+WARN	missing_definition	URI	IAO:0000115	
+WARN	missing_definition	volume	IAO:0000115	
+WARN	missing_definition	cites as data source	IAO:0000115	
+WARN	missing_definition	is cited as data source by	IAO:0000115	
+WARN	missing_definition	preferred namespace URI	IAO:0000115	
+WARN	missing_definition	Administrator Role	IAO:0000115	
+WARN	missing_definition	Advisee Role	IAO:0000115	
+WARN	missing_definition	Advising Process	IAO:0000115	
+WARN	missing_definition	Advisor Role	IAO:0000115	
+WARN	missing_definition	Attending Process	IAO:0000115	
+WARN	missing_definition	F1000 Link	IAO:0000115	
+WARN	missing_definition	Invited Talk	IAO:0000115	
+WARN	missing_definition	Issued Credential	IAO:0000115	
+WARN	missing_definition	Organizing Process	IAO:0000115	
+WARN	missing_definition	Presenting Process	IAO:0000115	
+WARN	missing_definition	abbreviation	IAO:0000115	
+WARN	missing_definition	has affiliated organization	IAO:0000115	
+WARN	missing_definition	assignee	IAO:0000115	
+WARN	missing_definition	assignee for patent	IAO:0000115	
+WARN	missing_definition	assigns	IAO:0000115	
+WARN	missing_definition	published US Classification Class/subclass (CCL) code	IAO:0000115	
+WARN	missing_definition	concept for	IAO:0000115	
+WARN	missing_definition	Orcid ID confirmation	IAO:0000115	
+WARN	missing_definition	contact information	IAO:0000115	
+WARN	missing_definition	contributor	IAO:0000115	
+WARN	missing_definition	credits	IAO:0000115	
+WARN	missing_definition	date filed	IAO:0000115	
+WARN	missing_definition	date issued	IAO:0000115	
+WARN	missing_definition	date/time	IAO:0000115	
+WARN	missing_definition	date/time interval	IAO:0000115	
+WARN	missing_definition	date/time precision	IAO:0000115	
+WARN	missing_definition	date/time value	IAO:0000115	
+WARN	missing_definition	degree candidacy	IAO:0000115	
+WARN	missing_definition	department or school name within institution	IAO:0000115	
+WARN	missing_definition	description	IAO:0000115	
+WARN	missing_definition	distributes	IAO:0000115	
+WARN	missing_definition	distributes funding from	IAO:0000115	
+WARN	missing_definition	eRA Commons ID	IAO:0000115	
+WARN	missing_definition	credential eligibility attained	IAO:0000115	
+WARN	missing_definition	end	IAO:0000115	
+WARN	missing_definition	entry term	IAO:0000115	
+WARN	missing_definition	equipment for	IAO:0000115	
+WARN	missing_definition	expiration date	IAO:0000115	
+WARN	missing_definition	http://vivoweb.org/ontology/core#facilityFor	IAO:0000115	
+WARN	missing_definition	featured in	IAO:0000115	
+WARN	missing_definition	features	IAO:0000115	
+WARN	missing_definition	keywords	IAO:0000115	
+WARN	missing_definition	provides funding for	IAO:0000115	
+WARN	missing_definition	geographic focus	IAO:0000115	
+WARN	missing_definition	geographic focus of	IAO:0000115	
+WARN	missing_definition	governing authority for	IAO:0000115	
+WARN	missing_definition	direct costs	IAO:0000115	
+WARN	missing_definition	subcontracted through	IAO:0000115	
+WARN	missing_definition	associated concept	IAO:0000115	
+WARN	missing_definition	has equipment	IAO:0000115	
+WARN	missing_definition	has facility	IAO:0000115	
+WARN	missing_definition	funding provided via	IAO:0000115	
+WARN	missing_definition	governing authority	IAO:0000115	
+WARN	missing_definition	has monetary amount	IAO:0000115	
+WARN	missing_definition	predecessor organization	IAO:0000115	
+WARN	missing_definition	has prerequisite	IAO:0000115	
+WARN	missing_definition	proceedings	IAO:0000115	
+WARN	missing_definition	published in	IAO:0000115	
+WARN	missing_definition	research areas	IAO:0000115	
+WARN	missing_definition	has subject area	IAO:0000115	
+WARN	missing_definition	successor organization	IAO:0000115	
+WARN	missing_definition	has translation	IAO:0000115	
+WARN	missing_definition	has value	IAO:0000115	
+WARN	missing_definition	hide from display	IAO:0000115	
+WARN	missing_definition	HR job title	IAO:0000115	
+WARN	missing_definition	International Classification (ICL) code	IAO:0000115	
+WARN	missing_definition	identifier	IAO:0000115	
+WARN	missing_definition	supported by	IAO:0000115	
+WARN	missing_definition	Is this person a corresponding author?	IAO:0000115	
+WARN	missing_definition	license number	IAO:0000115	
+WARN	missing_definition	local award ID	IAO:0000115	
+WARN	missing_definition	major field of degree	IAO:0000115	
+WARN	missing_definition	middle name or initial	IAO:0000115	
+WARN	missing_definition	NIH Manuscript Submission System ID	IAO:0000115	
+WARN	missing_definition	offered by	IAO:0000115	
+WARN	missing_definition	offers	IAO:0000115	
+WARN	missing_definition	OpenAlex ID	IAO:0000115	
+WARN	missing_definition	ORCID iD	IAO:0000115	
+WARN	missing_definition	outreach overview	IAO:0000115	
+WARN	missing_definition	patent number	IAO:0000115	
+WARN	missing_definition	place of publication	IAO:0000115	
+WARN	missing_definition	PubMed Central ID	IAO:0000115	
+WARN	missing_definition	preferred display order	IAO:0000115	
+WARN	missing_definition	prerequisite for	IAO:0000115	
+WARN	missing_definition	proceedings of	IAO:0000115	
+WARN	missing_definition	provides funding through	IAO:0000115	
+WARN	missing_definition	publication venue for	IAO:0000115	
+WARN	missing_definition	publisher	IAO:0000115	
+WARN	missing_definition	publisher of	IAO:0000115	
+WARN	missing_definition	rank	IAO:0000115	
+WARN	missing_definition	report identifier	IAO:0000115	
+WARN	missing_definition	reproduces	IAO:0000115	
+WARN	missing_definition	research area of	IAO:0000115	
+WARN	missing_definition	research overview	IAO:0000115	
+WARN	missing_definition	ISI Researcher ID	IAO:0000115	
+WARN	missing_definition	reviewed in	IAO:0000115	
+WARN	missing_definition	contributes to	IAO:0000115	
+WARN	missing_definition	ROR ID	IAO:0000115	
+WARN	missing_definition	Scopus ID	IAO:0000115	
+WARN	missing_definition	seating capacity	IAO:0000115	
+WARN	missing_definition	sponsor award ID	IAO:0000115	
+WARN	missing_definition	award sponsored by	IAO:0000115	
+WARN	missing_definition	sponsors award or honor	IAO:0000115	
+WARN	missing_definition	start	IAO:0000115	
+WARN	missing_definition	subcontracts grant	IAO:0000115	
+WARN	missing_definition	subject area of	IAO:0000115	
+WARN	missing_definition	supplemental information	IAO:0000115	
+WARN	missing_definition	supported by	IAO:0000115	
+WARN	missing_definition	supported publications or other works	IAO:0000115	
+WARN	missing_definition	supports	IAO:0000115	
+WARN	missing_definition	teaching overview	IAO:0000115	
+WARN	missing_definition	term label	IAO:0000115	
+WARN	missing_definition	term type	IAO:0000115	
+WARN	missing_definition	total award amount	IAO:0000115	
+WARN	missing_definition	translator of	IAO:0000115	
+WARN	missing_definition	valid in	IAO:0000115	
+WARN	missing_definition	access provided by	IAO:0000115	
+WARN	missing_definition	documentation for project or resource	IAO:0000115	
+WARN	missing_definition	protocol realized by	IAO:0000115	
+WARN	missing_definition	implements	IAO:0000115	
+WARN	missing_definition	is encoded in	IAO:0000115	
+WARN	missing_definition	oboInOwl:DbXref	IAO:0000115	
+WARN	missing_definition	oboInOwl:Definition	IAO:0000115	
+WARN	missing_definition	oboInOwl:Synonym	IAO:0000115	
+WARN	missing_definition	oboInOwl:SynonymType	IAO:0000115	
+WARN	missing_definition	has agent	IAO:0000115	
+WARN	missing_definition	Concept	IAO:0000115	
+WARN	missing_definition	related concept	IAO:0000115	
+WARN	missing_definition	Acquaintance	IAO:0000115	
+WARN	missing_definition	Address	IAO:0000115	
+WARN	missing_definition	Addressing	IAO:0000115	
+WARN	missing_definition	Agent	IAO:0000115	
+WARN	missing_definition	Calendar	IAO:0000115	
+WARN	missing_definition	Calendar Busy	IAO:0000115	
+WARN	missing_definition	Calendar Link	IAO:0000115	
+WARN	missing_definition	Calendar Request	IAO:0000115	
+WARN	missing_definition	Category	IAO:0000115	
+WARN	missing_definition	Cell	IAO:0000115	
+WARN	missing_definition	Child	IAO:0000115	
+WARN	missing_definition	Code	IAO:0000115	
+WARN	missing_definition	Colleague	IAO:0000115	
+WARN	missing_definition	Communication	IAO:0000115	
+WARN	missing_definition	Contact	IAO:0000115	
+WARN	missing_definition	Coresident	IAO:0000115	
+WARN	missing_definition	Coworker	IAO:0000115	
+WARN	missing_definition	Crush	IAO:0000115	
+WARN	missing_definition	Date	IAO:0000115	
+WARN	missing_definition	Email	IAO:0000115	
+WARN	missing_definition	Emergency	IAO:0000115	
+WARN	missing_definition	Explanatory	IAO:0000115	
+WARN	missing_definition	Fax	IAO:0000115	
+WARN	missing_definition	Female	IAO:0000115	
+WARN	missing_definition	Formatted Name	IAO:0000115	
+WARN	missing_definition	Friend	IAO:0000115	
+WARN	missing_definition	Gender	IAO:0000115	
+WARN	missing_definition	Geo	IAO:0000115	
+WARN	missing_definition	Geographical	IAO:0000115	
+WARN	missing_definition	Group	IAO:0000115	
+WARN	missing_definition	Home	IAO:0000115	
+WARN	missing_definition	Identification	IAO:0000115	
+WARN	missing_definition	Individual	IAO:0000115	
+WARN	missing_definition	Messaging	IAO:0000115	
+WARN	missing_definition	Key	IAO:0000115	
+WARN	missing_definition	Kin	IAO:0000115	
+WARN	missing_definition	VCard Kind	IAO:0000115	
+WARN	missing_definition	Language	IAO:0000115	
+WARN	missing_definition	Location	IAO:0000115	
+WARN	missing_definition	Logo	IAO:0000115	
+WARN	missing_definition	Male	IAO:0000115	
+WARN	missing_definition	Me	IAO:0000115	
+WARN	missing_definition	Met	IAO:0000115	
+WARN	missing_definition	Muse	IAO:0000115	
+WARN	missing_definition	Name	IAO:0000115	
+WARN	missing_definition	Neighbor	IAO:0000115	
+WARN	missing_definition	Nickname	IAO:0000115	
+WARN	missing_definition	None	IAO:0000115	
+WARN	missing_definition	Note	IAO:0000115	
+WARN	missing_definition	Organization	IAO:0000115	
+WARN	missing_definition	Organization Name	IAO:0000115	
+WARN	missing_definition	Organizational Unit Name	IAO:0000115	
+WARN	missing_definition	Organizational	IAO:0000115	
+WARN	missing_definition	Other	IAO:0000115	
+WARN	missing_definition	Pager	IAO:0000115	
+WARN	missing_definition	Parent	IAO:0000115	
+WARN	missing_definition	Photo	IAO:0000115	
+WARN	missing_definition	Related	IAO:0000115	
+WARN	missing_definition	Relation Type	IAO:0000115	
+WARN	missing_definition	Security	IAO:0000115	
+WARN	missing_definition	Sibling	IAO:0000115	
+WARN	missing_definition	Sound	IAO:0000115	
+WARN	missing_definition	Spouse	IAO:0000115	
+WARN	missing_definition	Sweetheart	IAO:0000115	
+WARN	missing_definition	Telephone	IAO:0000115	
+WARN	missing_definition	Telephone Type	IAO:0000115	
+WARN	missing_definition	Text	IAO:0000115	
+WARN	missing_definition	Text Phone	IAO:0000115	
+WARN	missing_definition	Time Zone	IAO:0000115	
+WARN	missing_definition	Title	IAO:0000115	
+WARN	missing_definition	Type	IAO:0000115	
+WARN	missing_definition	URL	IAO:0000115	
+WARN	missing_definition	Unknown	IAO:0000115	
+WARN	missing_definition	Video	IAO:0000115	
+WARN	missing_definition	Voice	IAO:0000115	
+WARN	missing_definition	Work	IAO:0000115	
+WARN	missing_definition	additional name	IAO:0000115	
+WARN	missing_definition	anniversary	IAO:0000115	
+WARN	missing_definition	birthdate	IAO:0000115	
+WARN	missing_definition	calendar busy	IAO:0000115	
+WARN	missing_definition	calendar link	IAO:0000115	
+WARN	missing_definition	calendar request	IAO:0000115	
+WARN	missing_definition	category	IAO:0000115	
+WARN	missing_definition	country	IAO:0000115	
+WARN	missing_definition	email	IAO:0000115	
+WARN	missing_definition	has last name	IAO:0000115	
+WARN	missing_definition	has formatted name	IAO:0000115	
+WARN	missing_definition	gender	IAO:0000115	
+WARN	missing_definition	geo	IAO:0000115	
+WARN	missing_definition	first name	IAO:0000115	
+WARN	missing_definition	has address	IAO:0000115	
+WARN	missing_definition	has calendar link	IAO:0000115	
+WARN	missing_definition	has calendar request	IAO:0000115	
+WARN	missing_definition	has calendar busy	IAO:0000115	
+WARN	missing_definition	has category	IAO:0000115	
+WARN	missing_definition	has email	IAO:0000115	
+WARN	missing_definition	has formatted name	IAO:0000115	
+WARN	missing_definition	has geo	IAO:0000115	
+WARN	missing_definition	has messaging	IAO:0000115	
+WARN	missing_definition	has key	IAO:0000115	
+WARN	missing_definition	has language	IAO:0000115	
+WARN	missing_definition	has logo	IAO:0000115	
+WARN	missing_definition	member	IAO:0000115	
+WARN	missing_definition	has name	IAO:0000115	
+WARN	missing_definition	has nickname	IAO:0000115	
+WARN	missing_definition	has note	IAO:0000115	
+WARN	missing_definition	has organization name	IAO:0000115	
+WARN	missing_definition	has organizational unit name	IAO:0000115	
+WARN	missing_definition	has photo	IAO:0000115	
+WARN	missing_definition	has related	IAO:0000115	
+WARN	missing_definition	has sound	IAO:0000115	
+WARN	missing_definition	has telephone	IAO:0000115	
+WARN	missing_definition	has time zone	IAO:0000115	
+WARN	missing_definition	has title	IAO:0000115	
+WARN	missing_definition	has URL	IAO:0000115	
+WARN	missing_definition	honorific prefix	IAO:0000115	
+WARN	missing_definition	honorific suffix	IAO:0000115	
+WARN	missing_definition	instant message	IAO:0000115	
+WARN	missing_definition	key	IAO:0000115	
+WARN	missing_definition	has language	IAO:0000115	
+WARN	missing_definition	locality	IAO:0000115	
+WARN	missing_definition	logo	IAO:0000115	
+WARN	missing_definition	nickname	IAO:0000115	
+WARN	missing_definition	note	IAO:0000115	
+WARN	missing_definition	organization name	IAO:0000115	
+WARN	missing_definition	organizational unit name	IAO:0000115	
+WARN	missing_definition	photo	IAO:0000115	
+WARN	missing_definition	postal code	IAO:0000115	
+WARN	missing_definition	product ID	IAO:0000115	
+WARN	missing_definition	region	IAO:0000115	
+WARN	missing_definition	related	IAO:0000115	
+WARN	missing_definition	revision	IAO:0000115	
+WARN	missing_definition	role	IAO:0000115	
+WARN	missing_definition	sort as	IAO:0000115	
+WARN	missing_definition	sound	IAO:0000115	
+WARN	missing_definition	source	IAO:0000115	
+WARN	missing_definition	street address	IAO:0000115	
+WARN	missing_definition	Telephone	IAO:0000115	
+WARN	missing_definition	timezone	IAO:0000115	
+WARN	missing_definition	title	IAO:0000115	
+WARN	missing_definition	uid	IAO:0000115	
+WARN	missing_definition	URL	IAO:0000115	
+WARN	missing_obsolete_label	uses software	rdfs:label	uses software@en
+INFO	lowercase_definition	realized in	IAO:0000600	[copied from inverse property 'realizes'] to say that b realizes c at t is to assert that there is some material entity d & b is a process which has participant d at t & c is a disposition or role of which d is bearer_of at t& the type instantiated by b is correlated with the type instantiated by c. (axiom label in BFO2 Reference: [059-003])
+INFO	lowercase_definition	realizes	IAO:0000600	to say that b realizes c at t is to assert that there is some material entity d & b is a process which has participant d at t & c is a disposition or role of which d is bearer_of at t& the type instantiated by b is correlated with the type instantiated by c. (axiom label in BFO2 Reference: [059-003])@en
+INFO	lowercase_definition	Objective Specification	IAO:0000115	a directive information entity that describes an intended process endpoint. When part of a plan specification the concretization is realized in a planned process in which the bearer tries to effect the world so that the process endpoint is achieved.@en
+INFO	lowercase_definition	Action Specification	IAO:0000115	a directive information entity that describes an action the bearer will take@en
+INFO	lowercase_definition	Journal Article	IAO:0000115	a report that is published in a journal@en
+INFO	lowercase_definition	Data Item	IAO:0000115	a data item is an information content entity that is intended to be a truthful statement about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements.@en
+INFO	lowercase_definition	Information Content Entity	IAO:0000115	an information content entity is an entity that is generically dependent on some artifact and stands in relation of aboutness to some entity@en
+INFO	lowercase_definition	Scalar Measurement Datum	IAO:0000115	a scalar measurement datum is a measurement datum that is composed of two parts, numerals and a unit label.@en
+INFO	lowercase_definition	Data about an Ontology Part	IAO:0000115	data about an ontology part is a data item about a part of an ontology, for example a term@en
+INFO	lowercase_definition	Plan Specification	IAO:0000115	a directive information entity that when concretized it is realized in a process in which the bearer tries to achieve the objectives, in part by taking the actions specified. Plan specifications includes parts such as objective specification, action specifications and conditional specifications.@en
+INFO	lowercase_definition	is about	IAO:0000115	is_about is a (currently) primitive relation that relates an information artifact to an entity.@en
+INFO	lowercase_definition	is quality measurement of	IAO:0000115	"m is a quality measurement of q at t when
+q is a quality
+there is a measurement process p that has specified output m, a measurement datum, that is about q@en"
+INFO	lowercase_definition	is quality measured as	IAO:0000115	inverse of the relation of is quality measurement of@en
+INFO	lowercase_definition	Regulatory Role	IAO:0000115	a role which inheres in material entities and is realized in the processes of making, enforcing or being defined by legislation or orders issued by a governmental body.@en
+INFO	lowercase_definition	Protocol	IAO:0000115	a protocol is a plan specification which has sufficient level of detail and quantitative information to communicate it between domain experts, so that different domain experts will reliably be able to independently reproduce the process.@en
+INFO	lowercase_definition	manufactured by	IAO:0000115	"c is_manufactured_by o means that there was a process p in which c was built in which a person, or set of people or machines did the work(bore the \""Manufacturer Role\"", and those people/and or machines were members or of directed by the organization to do this.@en"
+INFO	lowercase_definition	has grain	IAO:0000115	the relation of the cells in the finger of the skin to the finger, in which an indeterminate number of grains are parts of the whole by virtue of being grains in a collective that is part of the whole, and in which removing one granular part does not nec- essarily damage or diminish the whole. Ontological Whether there is a fixed, or nearly fixed number of parts - e.g. fingers of the hand, chambers of the heart, or wheels of a car - such that there can be a notion of a single one being missing, or whether, by contrast, the number of parts is indeterminate - e.g., cells in the skin of the hand, red cells in blood, or rubber molecules in the tread of the tire of the wheel of the car.
+INFO	lowercase_definition	produces	IAO:0000115	a produces b if some process that occurs_in a has_output b, where a and b are material entities. Examples: hybridoma cell line produces monoclonal antibody reagent; chondroblast produces avascular GAG-rich matrix.
+INFO	lowercase_definition	Issue	IAO:0000115	something that is printed or published and distributed, esp. a given number of a periodical
+INFO	lowercase_definition	Legal Document	IAO:0000115	a document that states some contractual relationship or grants some right
+INFO	lowercase_definition	Patent	IAO:0000115	(from BIBO) A document describing the exclusive right granted by a government to an inventor to manufacture, use, or sell an invention for a certain number of years
+INFO	lowercase_definition	Date/Time Interval	IAO:0000115	a specific period or duration, defined by (optional) start and end date/times.
+INFO	lowercase_definition	Relationship	IAO:0000115	a reified relationship
+INFO	lowercase_definition	study population count	IAO:0000115	number of human participants in the study (trial).
+INFO	lowercase_definition	Group	IAO:0000115	 A collection of individual agents (and may itself play the role of a Agent, ie. something that can perform actions). 
+INFO	missing_superclass	Contact Qualifier	rdfs:subClassOf	
+INFO	missing_superclass	Entity	rdfs:subClassOf	
+INFO	missing_superclass	Document Status	rdfs:subClassOf	
+INFO	missing_superclass	Award or Honor	rdfs:subClassOf	
+INFO	missing_superclass	Concept	rdfs:subClassOf	
+INFO	missing_superclass	Addressing	rdfs:subClassOf	
+INFO	missing_superclass	Calendar	rdfs:subClassOf	
+INFO	missing_superclass	Code	rdfs:subClassOf	
+INFO	missing_superclass	Communication	rdfs:subClassOf	
+INFO	missing_superclass	Explanatory	rdfs:subClassOf	
+INFO	missing_superclass	Geographical	rdfs:subClassOf	
+INFO	missing_superclass	Identification	rdfs:subClassOf	
+INFO	missing_superclass	Organizational	rdfs:subClassOf	
+INFO	missing_superclass	Security	rdfs:subClassOf	
